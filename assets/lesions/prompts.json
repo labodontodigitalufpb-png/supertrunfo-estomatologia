@@ -1,0 +1,202 @@
+[
+  {
+    "id": "macula_melanotica",
+    "name": "Melanotic macule",
+    "prompt": "Use case: scientific-educational. Create one photorealistic simulated clinical dental photograph for an educational oral medicine card: MELANOTIC MACULE. Anonymous adult, close-up of gently everted lower lip, a single small flat well-demarcated uniform brown macule on the lower lip vermilion, surrounding healthy tissue. Clinical macro photography, neutral dental examination light, realistic mucosal texture and anatomy, lesion clearly visible in the central area, landscape 4:3 composition. No text, no labels, no collage, no watermark, no patient identity. Modest clinical presentation, no bleeding, no instruments or surgery. This is a synthetic teaching illustration, not an actual patient photograph."
+  },
+  {
+    "id": "hiperplasia_fibrosa",
+    "name": "Fibrous hyperplasia",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Fibrous hyperplasia. Clinical features: Inner cheek at the bite line, a single smooth sessile firm-looking mucosa-colored rounded nodule, about 8 mm, intact surface. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "papiloma_escamoso",
+    "name": "Squamous papilloma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Squamous papilloma. Clinical features: Small solitary pedunculated white-pink cauliflower-like papillary growth on the lateral tongue, delicate fingerlike surface projections. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "mucocele",
+    "name": "Mucocele",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Mucocele. Clinical features: Inner lower lip gently everted, single dome-shaped translucent bluish smooth swelling, about 8 mm, intact surface. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "estomatite_protetica",
+    "name": "Denture stomatitis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Denture stomatitis. Clinical features: Direct view of hard palate after upper denture removal, diffuse well-demarcated red erythema confined to denture-bearing palatal mucosa, surrounding tissue normal. No denture obscuring the palate. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "ulceracao_aftosa",
+    "name": "Aphthous ulceration",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Aphthous ulceration. Clinical features: Inner lower lip with a small shallow oval aphthous ulcer, yellow-white fibrinous base and a narrow red halo, normal surrounding mucosa. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "herpes_recorrente",
+    "name": "Recurrent herpes",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Recurrent herpes. Clinical features: Hard palate with a small cluster of tiny adjacent shallow ulcers with red halos on keratinized mucosa; localized recurrent intraoral herpes, no generalized stomatitis. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "candidose",
+    "name": "Candidiasis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Candidiasis. Clinical features: Buccal mucosa with several discrete creamy white curd-like plaques on mildly erythematous tissue, pseudomembranous oral candidiasis. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "sialoadenite",
+    "name": "Sialadenitis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Sialadenitis. Clinical features: Floor of mouth with mildly swollen reddened submandibular duct papilla beside the lingual frenulum and a tiny cloudy droplet at the duct opening, nonsurgical examination. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "sialolitiase",
+    "name": "Sialolithiasis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Sialolithiasis. Clinical features: Floor of mouth with a small yellow-white salivary calculus visible at the submandibular duct opening next to the lingual frenulum and localized mild swelling, no surgical incision. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "hemangioma",
+    "name": "Hemangioma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Hemangioma. Clinical features: Lower lip mucosa with one smooth localized red-purple vascular nodule, about 1 cm, intact surface, soft-looking and well-defined. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "neuroma_traumatico",
+    "name": "Traumatic neuroma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Traumatic neuroma. Clinical features: Posterior mandibular edentulous alveolar ridge, small smooth pink submucosal nodule adjacent to an old healed extraction scar. Nonspecific clinical appearance, do not show exposed nerves. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "neurofibroma",
+    "name": "Neurofibroma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Neurofibroma. Clinical features: Buccal mucosa with one smooth well-defined sessile submucosal nodule about 1 cm, same color as adjacent normal mucosa, intact surface, nonspecific benign appearance. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "hiperplasia_fibrosa_inflamatoria",
+    "name": "Inflammatory fibrous hyperplasia",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Inflammatory fibrous hyperplasia. Clinical features: Lower anterior labial vestibule with two elongated redundant pink fibrous tissue folds and mild erythema along a denture flange contact line. Denture removed for examination. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "lipoma",
+    "name": "Lipoma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Lipoma. Clinical features: Inner cheek with a small smooth sessile pale yellow submucosal nodule, about 1 cm, intact mucosa, normal surrounding tissue. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "estomatite_nicotinica",
+    "name": "Nicotine stomatitis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Nicotine stomatitis. Clinical features: Hard palate diffusely pale gray-white with numerous pinpoint red dots representing inflamed minor salivary duct openings, intact surface, no ulceration. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "penfigoide",
+    "name": "Pemphigoid",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Pemphigoid. Clinical features: Attached gingiva around several adult teeth with patchy bright red desquamative gingivitis, superficial erosions and a small tense translucent blister, moderate localized presentation. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "sifilis",
+    "name": "Syphilis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Syphilis. Clinical features: Inner lower lip with a solitary round shallow clean-based ulcer, slightly raised firm-looking rim, representative primary oral chancre, no genital content. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "leucoplasia",
+    "name": "Leukoplakia",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Leukoplakia. Clinical features: Inner cheek with a localized homogeneous well-defined opaque white plaque, gently wrinkled surface, adjacent normal pink mucosa. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "queilite_actinica",
+    "name": "Actinic cheilitis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Actinic cheilitis. Clinical features: Lower lip vermilion with diffuse dryness and fine scaling, patchy pale atrophy and blurred vermilion border from chronic sun exposure, mild presentation, no bleeding. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "lp_reticular",
+    "name": "Reticular lichen planus",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Reticular lichen planus. Clinical features: Buccal mucosa with delicate interlacing white lacy Wickham striae on otherwise pink mucosa, characteristic reticular pattern, no ulceration. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "lp_atrofico",
+    "name": "Atrophic lichen planus",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Atrophic lichen planus. Clinical features: Buccal mucosa with a broad smooth thin erythematous atrophic area bordered by fine white reticular striae, no deep ulceration. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "eritema_multiforme",
+    "name": "Erythema multiforme",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Erythema multiforme. Clinical features: Close-up of lips with limited superficial crusted erosions and a few shallow adjacent labial mucosal erosions, clinical mild-to-moderate erythema multiforme presentation, no dripping blood. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "penfigo",
+    "name": "Pemphigus",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Pemphigus. Clinical features: Buccal mucosa with several irregular shallow erosions and delicate peeling epithelial margins, representative oral pemphigus vulgaris, no exaggerated deep tissue destruction. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "lupus",
+    "name": "Lupus",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Lupus. Clinical features: Buccal mucosa with a circumscribed central red atrophic patch bordered by fine radiating white striae and a slightly raised keratotic rim, representative oral discoid lupus lesion. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "lp_erosivo",
+    "name": "Erosive lichen planus",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Erosive lichen planus. Clinical features: Buccal mucosa with an irregular shallow erythematous erosion surrounded by white lacy reticular striae, characteristic erosive lichen planus. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "paracoccidioidomicose",
+    "name": "Paracoccidioidomycosis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Paracoccidioidomycosis. Clinical features: Adult gingiva and adjacent alveolar mucosa with a localized shallow granular ulcerated plaque, mulberry-like surface and fine pinpoint red spots, representative moriform stomatitis, no active bleeding. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "histoplasmose",
+    "name": "Histoplasmosis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Histoplasmosis. Clinical features: Adult lateral tongue with a solitary chronic irregular shallow ulcer, slightly raised margins and granular pale base, modest representative oral histoplasmosis lesion. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "actinomicose",
+    "name": "Actinomycosis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Actinomycosis. Clinical features: Anonymous adult cropped lower cheek and mandibular angle with a localized firm-looking swelling and one small closed-looking sinus tract opening, surrounding skin mildly red, no discharge or surgery. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "ameloblastoma",
+    "name": "Ameloblastoma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Ameloblastoma. Clinical features: Intraoral view of posterior mandible with a localized smooth buccal cortical expansion covered by intact normal pink mucosa, displacement of nearby teeth subtle. Representative clinical swelling, do not depict microscopic tissue or claim visual specificity. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "mixoma",
+    "name": "Myxoma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Myxoma. Clinical features: Intraoral posterior mandibular alveolar ridge with a broad smooth nonulcerated expansion covered by normal pink mucosa and subtle tooth displacement. Representative clinical presentation of an odontogenic myxoma, not visually diagnostic. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "queratocisto",
+    "name": "Odontogenic keratocyst",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Odontogenic keratocyst. Clinical features: Posterior mandibular vestibule with subtle localized smooth swelling covered by intact normal mucosa, representative nonspecific clinical presentation of an odontogenic keratocyst. No visible bone, no surgical opening. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "adenoma_pleomorfico",
+    "name": "Pleomorphic adenoma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Pleomorphic adenoma. Clinical features: Posterolateral hard palate with a solitary smooth dome-shaped submucosal swelling, intact normal pink mucosa, about 2 cm, representative pleomorphic adenoma. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "warthin",
+    "name": "Warthin tumor",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Warthin tumor. Clinical features: Anonymous adult cropped side of lower face and ear, smooth localized swelling at the tail of the parotid just below and in front of the earlobe, intact normal skin. Representative nonspecific clinical parotid mass, no full identifiable face. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "tuberculose",
+    "name": "Tuberculosis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Tuberculosis. Clinical features: Lateral tongue with a single chronic shallow irregular ulcer, slightly undermined margins and a pale granular base, modest representative oral tuberculosis presentation. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "leishmaniose",
+    "name": "Leishmaniasis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Leishmaniasis. Clinical features: Adult hard-soft palate junction with a localized irregular granular erythematous shallow ulcerated plaque, representative mucosal leishmaniasis, preserve normal anatomy and avoid extensive destruction. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "eritroplasia",
+    "name": "Erythroplakia",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Erythroplakia. Clinical features: Floor of mouth with a sharply demarcated flat velvety red patch, about 1.5 cm, surrounding normal mucosa and no white plaque. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "cme",
+    "name": "Mucoepidermoid carcinoma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Mucoepidermoid carcinoma. Clinical features: Posterolateral palate with a dome-shaped slightly bluish submucosal swelling, intact surface, representative low-grade mucoepidermoid carcinoma clinical appearance, no surgical exposure. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "cce",
+    "name": "Squamous cell carcinoma",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Squamous cell carcinoma. Clinical features: Lateral border of tongue with a localized irregular shallow ulcer, raised rolled firm-looking margins and adjacent patchy white-red mucosa, representative oral squamous cell carcinoma, no bleeding or advanced destruction. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  },
+  {
+    "id": "mucormicose",
+    "name": "Mucormycosis",
+    "prompt": "Use case: scientific-educational. Asset: one synthetic photorealistic clinical image for an oral medicine educational card. Subject: Mucormycosis. Clinical features: Hard palate with a small localized dark brown-black necrotic eschar surrounded by erythema, representative early palatal mucormycosis; restrained clinical depiction, no exposed bone or advanced facial destruction. Style: realistic dental clinical macro photography of an anonymous adult, natural mucosal or skin texture, neutral examination lighting, anatomically plausible proportions, lesion sharp and centered with enough anatomical context. Landscape 4:3 composition, consistent educational atlas style. No text, no labels, no arrows, no collage, no watermark, no patient identity. No instruments, surgery, active bleeding or sensational exaggeration. This is a simulated teaching illustration, not an actual patient photograph; clinical appearance alone does not establish a diagnosis."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "macula_melanotica",
+    "name": "Melanotic macule",
+    "status": "generated",
+    "image": "assets/lesions/macula_melanotica.jpg"
+  },
+  {
+    "id": "hiperplasia_fibrosa",
+    "name": "Fibrous hyperplasia",
+    "status": "generated",
+    "image": "assets/lesions/hiperplasia_fibrosa.jpg"
+  },
+  {
+    "id": "papiloma_escamoso",
+    "name": "Squamous papilloma",
+    "status": "generated",
+    "image": "assets/lesions/papiloma_escamoso.jpg"
+  },
+  {
+    "id": "mucocele",
+    "name": "Mucocele",
+    "status": "generated",
+    "image": "assets/lesions/mucocele.jpg"
+  },
+  {
+    "id": "estomatite_protetica",
+    "name": "Denture stomatitis",
+    "status": "generated",
+    "image": "assets/lesions/estomatite_protetica.jpg"
+  },
+  {
+    "id": "ulceracao_aftosa",
+    "name": "Aphthous ulceration",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "herpes_recorrente",
+    "name": "Recurrent herpes",
+    "status": "generated",
+    "image": "assets/lesions/herpes_recorrente.jpg"
+  },
+  {
+    "id": "candidose",
+    "name": "Candidiasis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "sialoadenite",
+    "name": "Sialadenitis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "sialolitiase",
+    "name": "Sialolithiasis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "hemangioma",
+    "name": "Hemangioma",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "neuroma_traumatico",
+    "name": "Traumatic neuroma",
+    "status": "generated",
+    "image": "assets/lesions/neuroma_traumatico.jpg"
+  },
+  {
+    "id": "neurofibroma",
+    "name": "Neurofibroma",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "hiperplasia_fibrosa_inflamatoria",
+    "name": "Inflammatory fibrous hyperplasia",
+    "status": "generated",
+    "image": "assets/lesions/hiperplasia_fibrosa_inflamatoria.jpg"
+  },
+  {
+    "id": "lipoma",
+    "name": "Lipoma",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "estomatite_nicotinica",
+    "name": "Nicotine stomatitis",
+    "status": "generated",
+    "image": "assets/lesions/estomatite_nicotinica.jpg"
+  },
+  {
+    "id": "penfigoide",
+    "name": "Pemphigoid",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "sifilis",
+    "name": "Syphilis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "leucoplasia",
+    "name": "Leukoplakia",
+    "status": "generated",
+    "image": "assets/lesions/leucoplasia.jpg"
+  },
+  {
+    "id": "queilite_actinica",
+    "name": "Actinic cheilitis",
+    "status": "generated",
+    "image": "assets/lesions/queilite_actinica.jpg"
+  },
+  {
+    "id": "lp_reticular",
+    "name": "Reticular lichen planus",
+    "status": "generated",
+    "image": "assets/lesions/lp_reticular.jpg"
+  },
+  {
+    "id": "lp_atrofico",
+    "name": "Atrophic lichen planus",
+    "status": "generated",
+    "image": "assets/lesions/lp_atrofico.jpg"
+  },
+  {
+    "id": "eritema_multiforme",
+    "name": "Erythema multiforme",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "penfigo",
+    "name": "Pemphigus",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "lupus",
+    "name": "Lupus",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "lp_erosivo",
+    "name": "Erosive lichen planus",
+    "status": "generated",
+    "image": "assets/lesions/lp_erosivo.jpg"
+  },
+  {
+    "id": "paracoccidioidomicose",
+    "name": "Paracoccidioidomycosis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "histoplasmose",
+    "name": "Histoplasmosis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "actinomicose",
+    "name": "Actinomycosis",
+    "status": "generated",
+    "image": "assets/lesions/actinomicose.jpg"
+  },
+  {
+    "id": "ameloblastoma",
+    "name": "Ameloblastoma",
+    "status": "generated",
+    "image": "assets/lesions/ameloblastoma.jpg"
+  },
+  {
+    "id": "mixoma",
+    "name": "Myxoma",
+    "status": "generated",
+    "image": "assets/lesions/mixoma.jpg"
+  },
+  {
+    "id": "queratocisto",
+    "name": "Odontogenic keratocyst",
+    "status": "generated",
+    "image": "assets/lesions/queratocisto.jpg"
+  },
+  {
+    "id": "adenoma_pleomorfico",
+    "name": "Pleomorphic adenoma",
+    "status": "generated",
+    "image": "assets/lesions/adenoma_pleomorfico.jpg"
+  },
+  {
+    "id": "warthin",
+    "name": "Warthin tumor",
+    "status": "generated",
+    "image": "assets/lesions/warthin.jpg"
+  },
+  {
+    "id": "tuberculose",
+    "name": "Tuberculosis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "leishmaniose",
+    "name": "Leishmaniasis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "eritroplasia",
+    "name": "Erythroplakia",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "cme",
+    "name": "Mucoepidermoid carcinoma",
+    "status": "generated",
+    "image": "assets/lesions/cme.jpg"
+  },
+  {
+    "id": "cce",
+    "name": "Squamous cell carcinoma",
+    "status": "blocked_by_image_generator",
+    "image": null
+  },
+  {
+    "id": "mucormicose",
+    "name": "Mucormycosis",
+    "status": "blocked_by_image_generator",
+    "image": null
+  }
+]

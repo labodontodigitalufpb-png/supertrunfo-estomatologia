@@ -11,7 +11,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/macula_melanotica.jpg"
   },
   {
     "id": "hiperplasia_fibrosa",
@@ -25,7 +26,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/hiperplasia_fibrosa.jpg"
   },
   {
     "id": "papiloma_escamoso",
@@ -39,7 +41,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/papiloma_escamoso.jpg"
   },
   {
     "id": "mucocele",
@@ -53,7 +56,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/mucocele.jpg"
   },
   {
     "id": "estomatite_protetica",
@@ -67,7 +71,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/estomatite_protetica.jpg"
   },
   {
     "id": "ulceracao_aftosa",
@@ -81,7 +86,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": null
   },
   {
     "id": "herpes_recorrente",
@@ -95,7 +101,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/herpes_recorrente.jpg"
   },
   {
     "id": "candidose",
@@ -109,7 +116,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "sialoadenite",
@@ -123,7 +131,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "sialolitiase",
@@ -137,7 +146,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 0
-    }
+    },
+    "image": null
   },
   {
     "id": "hemangioma",
@@ -151,7 +161,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "neuroma_traumatico",
@@ -165,7 +176,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/neuroma_traumatico.jpg"
   },
   {
     "id": "neurofibroma",
@@ -179,7 +191,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "hiperplasia_fibrosa_inflamatoria",
@@ -193,7 +206,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/hiperplasia_fibrosa_inflamatoria.jpg"
   },
   {
     "id": "lipoma",
@@ -207,7 +221,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": null
   },
   {
     "id": "estomatite_nicotinica",
@@ -221,7 +236,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/estomatite_nicotinica.jpg"
   },
   {
     "id": "penfigoide",
@@ -235,7 +251,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": null
   },
   {
     "id": "sifilis",
@@ -249,7 +266,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "leucoplasia",
@@ -263,7 +281,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 2
-    }
+    },
+    "image": "assets/lesions/leucoplasia.jpg"
   },
   {
     "id": "queilite_actinica",
@@ -277,7 +296,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 2
-    }
+    },
+    "image": "assets/lesions/queilite_actinica.jpg"
   },
   {
     "id": "lp_reticular",
@@ -291,7 +311,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 1
-    }
+    },
+    "image": "assets/lesions/lp_reticular.jpg"
   },
   {
     "id": "lp_atrofico",
@@ -305,7 +326,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": "assets/lesions/lp_atrofico.jpg"
   },
   {
     "id": "eritema_multiforme",
@@ -319,7 +341,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "penfigo",
@@ -333,7 +356,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 3
-    }
+    },
+    "image": null
   },
   {
     "id": "lupus",
@@ -347,7 +371,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": null
   },
   {
     "id": "lp_erosivo",
@@ -361,7 +386,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 2
-    }
+    },
+    "image": "assets/lesions/lp_erosivo.jpg"
   },
   {
     "id": "paracoccidioidomicose",
@@ -375,7 +401,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": null
   },
   {
     "id": "histoplasmose",
@@ -389,7 +416,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": null
   },
   {
     "id": "actinomicose",
@@ -403,7 +431,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 1
-    }
+    },
+    "image": "assets/lesions/actinomicose.jpg"
   },
   {
     "id": "ameloblastoma",
@@ -417,7 +446,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": "assets/lesions/ameloblastoma.jpg"
   },
   {
     "id": "mixoma",
@@ -431,7 +461,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": "assets/lesions/mixoma.jpg"
   },
   {
     "id": "queratocisto",
@@ -445,7 +476,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": "assets/lesions/queratocisto.jpg"
   },
   {
     "id": "adenoma_pleomorfico",
@@ -459,7 +491,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": "assets/lesions/adenoma_pleomorfico.jpg"
   },
   {
     "id": "warthin",
@@ -473,7 +506,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/warthin.jpg"
   },
   {
     "id": "tuberculose",
@@ -487,7 +521,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": null
   },
   {
     "id": "leishmaniose",
@@ -501,7 +536,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": null
   },
   {
     "id": "eritroplasia",
@@ -515,7 +551,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 3
-    }
+    },
+    "image": null
   },
   {
     "id": "cme",
@@ -529,7 +566,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 2
-    }
+    },
+    "image": "assets/lesions/cme.jpg"
   },
   {
     "id": "cce",
@@ -543,7 +581,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 3
-    }
+    },
+    "image": null
   },
   {
     "id": "mucormicose",
@@ -557,7 +596,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 2,
       "prognostico": 3
-    }
+    },
+    "image": null
   },
   {
     "id": "sialolitíase",
@@ -571,7 +611,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 0
-    }
+    },
+    "image": null
   },
   {
     "id": "eritema_multiforme_dup",
@@ -585,7 +626,8 @@ export const CARDS = [
       "sistemico": 1,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": null
   },
   {
     "id": "adenoma_pleomorfico_dup",
@@ -599,7 +641,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
-    }
+    },
+    "image": "assets/lesions/adenoma_pleomorfico.jpg"
   },
   {
     "id": "tumor_warthin_dup",
@@ -613,7 +656,8 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/warthin.jpg"
   },
   {
     "id": "estomatite_nicotinica_dup",
@@ -627,6 +671,7 @@ export const CARDS = [
       "sistemico": 0,
       "complexo": 0,
       "prognostico": 0
-    }
+    },
+    "image": "assets/lesions/estomatite_nicotinica.jpg"
   }
 ];

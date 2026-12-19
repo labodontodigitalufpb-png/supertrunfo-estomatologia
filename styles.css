@@ -200,3 +200,19 @@ button.mini{
 }
 .hint{color:var(--muted); margin-bottom:10px}
 .attr-buttons{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px}
+
+.lesion-figure{margin:14px 0 10px; position:relative}
+.lesion-figure a{display:block; border-radius:12px; overflow:hidden; background:var(--panel2)}
+.lesion-figure a:focus-visible{outline:3px solid var(--accent); outline-offset:3px}
+.lesion-image{display:block; width:100%; height:auto; aspect-ratio:4 / 3; object-fit:contain}
+.lesion-figure figcaption{margin-top:5px; color:var(--muted); font-size:12px; line-height:1.4}
+.card-head{flex-wrap:wrap}
+.badge{white-space:normal}
+@media(max-width:700px){
+  .board{grid-template-columns:minmax(0,1fr)}
+  .vs{margin:0; padding:2px}
+  .wrap{padding:12px}
+  .card{min-width:0}
+}
+.image-unavailable{margin:14px 0 10px; color:var(--muted); font-size:14px}
+.hidden-illustration{display:grid; place-items:center; aspect-ratio:4 / 3; margin:14px 0 10px; border:1px dashed var(--line); border-radius:12px; background:var(--panel2); color:var(--muted); font-size:48px; font-weight:800}
