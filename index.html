@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>SuperTrunfo • Estomatologia (Online)</title>
+  <title>SuperTrunfo • Oral Medicine (Online)</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -11,39 +11,39 @@
     <div class="brand">
       <div class="logo">🦷</div>
       <div>
-        <div class="title">SuperTrunfo • Estomatologia</div>
-        <div class="subtitle">Multiplayer (salas) • Graduação • Modo competitivo</div>
+        <div class="title">SuperTrunfo • Oral Medicine</div>
+        <div class="subtitle">Multiplayer (rooms) • Undergraduate • Competitive mode</div>
       </div>
     </div>
   </header>
 
   <main class="wrap">
     <section class="panel" id="lobby">
-      <h2>Sala</h2>
+      <h2>Room</h2>
 
-      <label>Seu nome</label>
-      <input id="playerName" placeholder="Ex.: Ana" />
+      <label>Your name</label>
+      <input id="playerName" placeholder="e.g., Ana" />
 
       <div class="row">
-        <button id="createRoom">Criar sala</button>
+        <button id="createRoom">Create room</button>
       </div>
 
       <div class="sep"></div>
 
-      <label>Código da sala</label>
-      <input id="roomCode" placeholder="Ex.: A7K2" maxlength="6" />
+      <label>Room code</label>
+      <input id="roomCode" placeholder="e.g., A7K2" maxlength="6" />
       <div class="row">
-        <button id="joinRoom">Entrar na sala</button>
+        <button id="joinRoom">Join room</button>
       </div>
 
       <p class="muted" id="lobbyMsg"></p>
 
       <details class="help">
-        <summary>Checklist rápido (se der erro)</summary>
+        <summary>Quick troubleshooting checklist</summary>
         <ul>
-          <li>Abra via servidor (Live Server / Netlify / Firebase Hosting) — não por duplo clique.</li>
-          <li>Ative Auth anônima e Firestore no Firebase.</li>
-          <li>Cole o <code>firebaseConfig</code> no arquivo <code>mp.js</code>.</li>
+          <li>Open through a server (Live Server / Netlify / Firebase Hosting) rather than double-clicking the file.</li>
+          <li>Enable anonymous authentication and Firestore in Firebase.</li>
+          <li>Paste your <code>firebaseConfig</code> into <code>mp.js</code>.</li>
         </ul>
       </details>
     </section>
@@ -51,27 +51,27 @@
     <section class="panel hidden" id="game">
       <div class="status">
         <div class="pill">
-          Sala: <b id="roomIdView">—</b>
-          <button id="copyRoom" class="mini">Copiar</button>
+          Room: <b id="roomIdView">—</b>
+          <button id="copyRoom" class="mini">Copy</button>
         </div>
-        <div class="pill">Rodada: <b id="roundNo">1</b></div>
-        <div class="pill">Vez de: <b id="turnPlayer">—</b></div>
-        <div class="pill">Atributo: <b id="chosenAttr">—</b></div>
-        <div class="pill">Resultado: <b id="resultText">—</b></div>
+        <div class="pill">Round: <b id="roundNo">1</b></div>
+        <div class="pill">Turn: <b id="turnPlayer">—</b></div>
+        <div class="pill">Attribute: <b id="chosenAttr">—</b></div>
+        <div class="pill">Result: <b id="resultText">—</b></div>
       </div>
 
       <div class="board">
         <div class="stack">
-          <div class="stack-title" id="p1Name">Jogador 1</div>
-          <div class="stack-meta">Cartas: <b id="p1Count">0</b> • Vitórias: <b id="p1Wins">0</b></div>
+          <div class="stack-title" id="p1Name">Player 1</div>
+          <div class="stack-meta">Cards: <b id="p1Count">0</b> • Wins: <b id="p1Wins">0</b></div>
           <div class="card" id="p1Card"></div>
         </div>
 
         <div class="vs">VS</div>
 
         <div class="stack">
-          <div class="stack-title" id="p2Name">Jogador 2</div>
-          <div class="stack-meta">Cartas: <b id="p2Count">0</b> • Vitórias: <b id="p2Wins">0</b></div>
+          <div class="stack-title" id="p2Name">Player 2</div>
+          <div class="stack-meta">Cards: <b id="p2Count">0</b> • Wins: <b id="p2Wins">0</b></div>
           <div class="card" id="p2Card"></div>
         </div>
       </div>
@@ -81,24 +81,24 @@
         <div class="attr-buttons" id="attrButtons"></div>
 
         <div class="row">
-          <button id="revealBtn">Revelar</button>
-          <button id="nextRoundBtn">Próxima rodada</button>
+          <button id="revealBtn">Reveal</button>
+          <button id="nextRoundBtn">Next round</button>
         </div>
 
         <p class="muted" id="gameMsg"></p>
 
         <details class="help">
-          <summary>Manual rápido</summary>
-          <p><b>Objetivo:</b> ficar com todas as cartas.</p>
-          <p><b>Turno:</b> o jogador da vez escolhe 1 atributo. Depois clique em <b>Revelar</b>. O maior valor vence e leva as duas cartas.</p>
-          <p><b>Empate:</b> cada um mantém sua carta (as duas rodam para o fim do deck).</p>
-          <p><b>Modo didático:</b> antes de revelar, leia a descrição clínica curta.</p>
+          <summary>Quick guide</summary>
+          <p><b>Goal:</b> collect all the cards.</p>
+          <p><b>Turn:</b> the player whose turn it is chooses one attribute. Then click <b>Reveal</b>. The higher value wins and takes both cards.</p>
+          <p><b>Tie:</b> each player keeps their card (both cards move to the bottom of their respective decks).</p>
+          <p><b>Learning mode:</b> before revealing, read the short clinical description.</p>
           <ul>
-            <li>😖 Dor (0–3)</li>
-            <li>🔁 Lesões múltiplas (0/1)</li>
-            <li>🌍 Quadro sistêmico (0/1)</li>
-            <li>🏥 Tratamento complexo (0–2)</li>
-            <li>🔮 Prognóstico (0–3) — quanto maior, pior (mais “forte” no jogo)</li>
+            <li>😖 Pain (0–3)</li>
+            <li>🔁 Multiple lesions (0/1)</li>
+            <li>🌍 Systemic involvement (0/1)</li>
+            <li>🏥 Complex treatment (0–2)</li>
+            <li>🔮 Prognosis (0–3) — higher means worse (a “stronger” card in the game)</li>
           </ul>
         </details>
       </section>

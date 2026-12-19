@@ -27,11 +27,11 @@ const db = getFirestore(app);
 const $ = (id)=>document.getElementById(id);
 
 const ATTRS = [
-  { key:"dor", label:"😖 Dor", hint:"(0–3)" },
-  { key:"multiplas", label:"🔁 Lesões múltiplas", hint:"(0/1)" },
-  { key:"sistemico", label:"🌍 Quadro sistêmico", hint:"(0/1)" },
-  { key:"complexo", label:"🏥 Tratamento complexo", hint:"(0–2)" },
-  { key:"prognostico", label:"🔮 Prognóstico", hint:"(0–3)" },
+  { key:"dor", label:"😖 Pain", hint:"(0–3)" },
+  { key:"multiplas", label:"🔁 Multiple lesions", hint:"(0/1)" },
+  { key:"sistemico", label:"🌍 Systemic involvement", hint:"(0/1)" },
+  { key:"complexo", label:"🏥 Complex treatment", hint:"(0–2)" },
+  { key:"prognostico", label:"🔮 Prognosis", hint:"(0–3)" },
 ];
 
 const cardById = new Map(CARDS.map(c=>[c.id,c]));
@@ -55,23 +55,23 @@ function makeRoomCode(){
 
 function rarityBadge(r){
   const map = {
-    common: {txt:"COMUM 🟢", cls:"r-common"},
-    uncommon: {txt:"INCOMUM 🔵", cls:"r-uncommon"},
-    rare: {txt:"RARA 🟣", cls:"r-rare"},
-    veryrare: {txt:"MUITO RARA 🟠", cls:"r-veryrare"},
-    boss: {txt:"CHEFE 🔴", cls:"r-boss"},
+    common: {txt:"COMMON 🟢", cls:"r-common"},
+    uncommon: {txt:"UNCOMMON 🔵", cls:"r-uncommon"},
+    rare: {txt:"RARE 🟣", cls:"r-rare"},
+    veryrare: {txt:"VERY RARE 🟠", cls:"r-veryrare"},
+    boss: {txt:"BOSS 🔴", cls:"r-boss"},
   };
   return map[r] || map.common;
 }
 
 function createCardHTML(card, hidden=false){
-  if(!card) return `<div class="card-desc">Sem carta.</div>`;
+  if(!card) return `<div class="card-desc">No card.</div>`;
   if(hidden){
     return `
       <div class="card-head">
         <div>
           <div class="card-name">???</div>
-          <div class="card-desc">Carta oculta.</div>
+          <div class="card-desc">Hidden card.</div>
         </div>
         <div class="badges"><span class="badge">—</span></div>
       </div>
@@ -124,11 +124,11 @@ function render(room){
   const meIsP1 = room.p1?.uid === myUid;
   const meIsP2 = room.p2?.uid === myUid;
 
-  $("p1Name").textContent = room.p1?.name || "Jogador 1";
-  $("p2Name").textContent = room.p2?.name || "Jogador 2";
+  $("p1Name").textContent = room.p1?.name || "Player 1";
+  $("p2Name").textContent = room.p2?.name || "Player 2";
 
   $("roundNo").textContent = String(room.round || 1);
-  $("turnPlayer").textContent = room.turn === "p1" ? (room.p1?.name||"Jogador 1") : (room.p2?.name||"Jogador 2");
+  $("turnPlayer").textContent = room.turn === "p1" ? (room.p1?.name||"Player 1") : (room.p2?.name||"Player 2");
   $("chosenAttr").textContent = room.chosenAttr ? ATTRS.find(a=>a.key===room.chosenAttr).label : "—";
   $("resultText").textContent = room.lastResult || "—";
 
@@ -176,14 +176,14 @@ function render(room){
   $("nextRoundBtn").disabled = !(phase==="resolved");
 
   $("hint").textContent =
-    phase==="choose" ? (iAmTurn ? "Escolha um atributo." : "Aguardando o outro jogador escolher...") :
-    phase==="chosen" ? "Clique em Revelar (qualquer jogador pode)." :
-    phase==="resolved" ? "Clique em Próxima rodada (qualquer jogador pode)." :
+    phase==="choose" ? (iAmTurn ? "Choose an attribute." : "Waiting for the other player to choose...") :
+    phase==="chosen" ? "Click Reveal (either player can do this)." :
+    phase==="resolved" ? "Click Next round (either player can do this)." :
     "—";
 }
 
 async function createRoom(){
-  const name = $("playerName").value.trim() || "Jogador 1";
+  const name = $("playerName").value.trim() || "Player 1";
   const roomId = makeRoomCode();
 
   const deck = shuffle(CARDS.map(c=>c.id));
@@ -200,27 +200,27 @@ async function createRoom(){
     lastResult: "",
     lastReveal: null,
     p1: { uid: myUid, name, deck: deck.slice(0, mid), wins: 0 },
-    p2: { uid: null, name: "Jogador 2", deck: deck.slice(mid), wins: 0 },
+    p2: { uid: null, name: "Player 2", deck: deck.slice(mid), wins: 0 },
   });
 
   openRoom(roomId);
 }
 
 async function joinRoom(){
-  const name = $("playerName").value.trim() || "Jogador 2";
+  const name = $("playerName").value.trim() || "Player 2";
   const roomId = $("roomCode").value.trim().toUpperCase();
   if(!roomId) return;
 
   const roomRef = doc(db, "rooms", roomId);
   const snap = await getDoc(roomRef);
   if(!snap.exists()){
-    $("lobbyMsg").textContent = "Sala não encontrada.";
+    $("lobbyMsg").textContent = "Room not found.";
     return;
   }
 
   const room = snap.data();
   if(room.p2?.uid && room.p2.uid !== myUid){
-    $("lobbyMsg").textContent = "Sala cheia.";
+    $("lobbyMsg").textContent = "Room is full.";
     return;
   }
 
@@ -287,19 +287,19 @@ async function reveal(){
     let p2Wins = room.p2.wins || 0;
 
     if(v1 > v2){
-      lastResult = `✅ ${room.p1.name} venceu (${v1} > ${v2}).`;
+      lastResult = `✅ ${room.p1.name} won (${v1} > ${v2}).`;
       p1Wins++;
       p1Deck.push(p1Deck.shift());
       p1Deck.push(p2Deck.shift());
       turn = "p1";
     } else if(v2 > v1){
-      lastResult = `✅ ${room.p2.name} venceu (${v2} > ${v1}).`;
+      lastResult = `✅ ${room.p2.name} won (${v2} > ${v1}).`;
       p2Wins++;
       p2Deck.push(p2Deck.shift());
       p2Deck.push(p1Deck.shift());
       turn = "p2";
     } else {
-      lastResult = `🤝 Empate (${v1} = ${v2}).`;
+      lastResult = `🤝 Tie (${v1} = ${v2}).`;
       p1Deck.push(p1Deck.shift());
       p2Deck.push(p2Deck.shift());
       turn = (room.turn==="p1") ? "p2" : "p1";
@@ -310,7 +310,7 @@ async function reveal(){
     let status = room.status;
     if(p1Deck.length === 0 || p2Deck.length === 0){
       status = "finished";
-      lastResult += " 🏁 Fim de jogo!";
+      lastResult += " 🏁 Game over!";
     }
 
     tx.update(roomRef, {
@@ -349,7 +349,7 @@ $("copyRoom")?.addEventListener("click", async ()=>{
   const code = $("roomIdView").textContent.trim();
   try{
     await navigator.clipboard.writeText(code);
-    $("gameMsg").textContent = `✅ Código ${code} copiado!`;
+    $("gameMsg").textContent = `✅ Code ${code} copied!`;
     setTimeout(()=> $("gameMsg").textContent = "", 2000);
   }catch(e){
     const ta = document.createElement("textarea");
@@ -358,7 +358,7 @@ $("copyRoom")?.addEventListener("click", async ()=>{
     ta.select();
     document.execCommand("copy");
     ta.remove();
-    $("gameMsg").textContent = `✅ Código ${code} copiado!`;
+    $("gameMsg").textContent = `✅ Code ${code} copied!`;
     setTimeout(()=> $("gameMsg").textContent = "", 2000);
   }
 });

@@ -1,10 +1,10 @@
 export const CARDS = [
   {
     "id": "macula_melanotica",
-    "name": "Mácula melanótica",
-    "category": "Pigmentada",
+    "name": "Melanotic macule",
+    "category": "Pigmented",
     "rarity": "common",
-    "desc": "Mácula castanha bem delimitada, estável e assintomática. Importante diferenciar de outras pigmentações.",
+    "desc": "A well-defined, stable, asymptomatic brown macule. Important to distinguish from other types of pigmentation.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -15,10 +15,10 @@ export const CARDS = [
   },
   {
     "id": "hiperplasia_fibrosa",
-    "name": "Hiperplasia fibrosa",
-    "category": "Reacional",
+    "name": "Fibrous hyperplasia",
+    "category": "Reactive",
     "rarity": "common",
-    "desc": "Nódulo/placa fibrosa por trauma crônico (mordiscamento, prótese). Crescimento lento e firme.",
+    "desc": "A fibrous nodule or plaque caused by chronic trauma (biting or dentures). Slow-growing and firm.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -29,10 +29,10 @@ export const CARDS = [
   },
   {
     "id": "papiloma_escamoso",
-    "name": "Papiloma escamoso",
-    "category": "Benigna",
+    "name": "Squamous papilloma",
+    "category": "Benign",
     "rarity": "common",
-    "desc": "Lesão exofítica papilomatosa, geralmente única e assintomática. Tratamento comum: remoção.",
+    "desc": "An exophytic, papillomatous lesion, usually solitary and asymptomatic. Common treatment: removal.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -44,9 +44,9 @@ export const CARDS = [
   {
     "id": "mucocele",
     "name": "Mucocele",
-    "category": "Cística/pseudocística",
+    "category": "Cystic/pseudocystic",
     "rarity": "common",
-    "desc": "Aumento de volume flutuante, comum em lábio inferior, associado a trauma de glândulas salivares menores.",
+    "desc": "A fluctuant swelling, common on the lower lip, associated with trauma to minor salivary glands.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -57,10 +57,10 @@ export const CARDS = [
   },
   {
     "id": "estomatite_protetica",
-    "name": "Estomatite protética",
-    "category": "Inflamatória/Infecciosa",
+    "name": "Denture stomatitis",
+    "category": "Inflammatory/infectious",
     "rarity": "common",
-    "desc": "Eritema sob prótese, frequentemente associado a Candida e higiene inadequada. Melhora com ajuste e higiene.",
+    "desc": "Redness beneath a denture, often associated with Candida and inadequate hygiene. Improves with denture adjustment and hygiene.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -71,10 +71,10 @@ export const CARDS = [
   },
   {
     "id": "ulceracao_aftosa",
-    "name": "Ulceração aftosa",
-    "category": "Inflamatória",
+    "name": "Aphthous ulceration",
+    "category": "Inflammatory",
     "rarity": "common",
-    "desc": "Úlcera superficial recorrente e dolorosa, fundo esbranquiçado e bordas regulares. Curso autolimitado.",
+    "desc": "A recurrent, painful, superficial ulcer with a whitish base and regular borders. Self-limiting course.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -85,10 +85,10 @@ export const CARDS = [
   },
   {
     "id": "herpes_recorrente",
-    "name": "Herpes recorrente",
-    "category": "Infecciosa (viral)",
+    "name": "Recurrent herpes",
+    "category": "Infectious (viral)",
     "rarity": "uncommon",
-    "desc": "Vesículas/úlceras dolorosas recorrentes, sobretudo em mucosa queratinizada. Curso autolimitado.",
+    "desc": "Recurrent painful vesicles or ulcers, mainly on keratinized mucosa. Self-limiting course.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -99,10 +99,10 @@ export const CARDS = [
   },
   {
     "id": "candidose",
-    "name": "Candidose",
-    "category": "Infecciosa (fúngica)",
+    "name": "Candidiasis",
+    "category": "Infectious (fungal)",
     "rarity": "uncommon",
-    "desc": "Placas brancas removíveis e/ou eritema com ardor. Associada a prótese, antibióticos e imunossupressão.",
+    "desc": "Removable white plaques and/or redness with a burning sensation. Associated with dentures, antibiotics, and immunosuppression.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -113,10 +113,10 @@ export const CARDS = [
   },
   {
     "id": "sialoadenite",
-    "name": "Sialoadenite",
+    "name": "Sialadenitis",
     "category": "Glandular",
     "rarity": "uncommon",
-    "desc": "Dor e aumento de volume em glândula salivar, com possível febre/estado geral. Pode ser infecciosa/obstrutiva.",
+    "desc": "Pain and swelling in a salivary gland, with possible fever or malaise. May be infectious or obstructive.",
     "stats": {
       "dor": 2,
       "multiplas": 0,
@@ -127,10 +127,10 @@ export const CARDS = [
   },
   {
     "id": "sialolitiase",
-    "name": "Sialolitíase",
+    "name": "Sialolithiasis",
     "category": "Glandular",
     "rarity": "uncommon",
-    "desc": "Obstrução por cálculo com dor e inchaço, muitas vezes durante as refeições (submandibular é comum).",
+    "desc": "Obstruction by a stone causing pain and swelling, often during meals (commonly in the submandibular gland).",
     "stats": {
       "dor": 2,
       "multiplas": 0,
@@ -144,7 +144,7 @@ export const CARDS = [
     "name": "Hemangioma",
     "category": "Vascular",
     "rarity": "uncommon",
-    "desc": "Lesão vermelho-arroxeada e compressível. Manejo varia (observação, escleroterapia, excisão).",
+    "desc": "A compressible, reddish-purple lesion. Management varies (observation, sclerotherapy, or excision).",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -155,10 +155,10 @@ export const CARDS = [
   },
   {
     "id": "neuroma_traumatico",
-    "name": "Neuroma traumático",
-    "category": "Reacional (neural)",
+    "name": "Traumatic neuroma",
+    "category": "Reactive (neural)",
     "rarity": "uncommon",
-    "desc": "Nódulo doloroso em trajeto nervoso após trauma/cirurgia. Dor à palpação é frequente.",
+    "desc": "A painful nodule along a nerve following trauma or surgery. Tenderness on palpation is common.",
     "stats": {
       "dor": 2,
       "multiplas": 0,
@@ -170,9 +170,9 @@ export const CARDS = [
   {
     "id": "neurofibroma",
     "name": "Neurofibroma",
-    "category": "Benigna (neural)",
+    "category": "Benign (neural)",
     "rarity": "uncommon",
-    "desc": "Nódulo submucoso geralmente assintomático; pode ser múltiplo em neurofibromatose.",
+    "desc": "A usually asymptomatic submucosal nodule; multiple lesions may occur in neurofibromatosis.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -183,10 +183,10 @@ export const CARDS = [
   },
   {
     "id": "hiperplasia_fibrosa_inflamatoria",
-    "name": "Hiperplasia fibrosa inflamatória",
-    "category": "Reacional",
+    "name": "Inflammatory fibrous hyperplasia",
+    "category": "Reactive",
     "rarity": "uncommon",
-    "desc": "Dobras/fibrose por trauma protético, com inflamação e desconforto local variável.",
+    "desc": "Tissue folds or fibrosis caused by denture trauma, with inflammation and variable local discomfort.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -198,9 +198,9 @@ export const CARDS = [
   {
     "id": "lipoma",
     "name": "Lipoma",
-    "category": "Benigna",
+    "category": "Benign",
     "rarity": "uncommon",
-    "desc": "Nódulo amarelado e macio, crescimento lento e assintomático. Excisão costuma ser curativa.",
+    "desc": "A soft, yellowish, slow-growing, asymptomatic nodule. Excision is usually curative.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -211,10 +211,10 @@ export const CARDS = [
   },
   {
     "id": "estomatite_nicotinica",
-    "name": "Estomatite nicotínica",
-    "category": "Reacional/Tabaco",
+    "name": "Nicotine stomatitis",
+    "category": "Reactive/tobacco-related",
     "rarity": "uncommon",
-    "desc": "Palato esbranquiçado com pontilhado dos óstios glandulares, relacionado ao calor do fumo.",
+    "desc": "A whitish palate with pinpoint salivary duct openings, related to heat from smoking.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -225,10 +225,10 @@ export const CARDS = [
   },
   {
     "id": "penfigoide",
-    "name": "Penfigóide",
-    "category": "Imunomediada",
+    "name": "Pemphigoid",
+    "category": "Immune-mediated",
     "rarity": "rare",
-    "desc": "Doença bolhosa subepitelial com erosões/ulcerações; pode acometer gengiva. Pode exigir imunossupressão.",
+    "desc": "A subepithelial blistering disease with erosions or ulcers; may affect the gingiva. May require immunosuppression.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -239,10 +239,10 @@ export const CARDS = [
   },
   {
     "id": "sifilis",
-    "name": "Sífilis",
-    "category": "Infecciosa (bacteriana)",
+    "name": "Syphilis",
+    "category": "Infectious (bacterial)",
     "rarity": "rare",
-    "desc": "Pode causar úlceras e placas; manifestações variam por estágio. Requer sorologia e tratamento sistêmico.",
+    "desc": "May cause ulcers and plaques; manifestations vary by stage. Requires serologic testing and systemic treatment.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -253,10 +253,10 @@ export const CARDS = [
   },
   {
     "id": "leucoplasia",
-    "name": "Leucoplasia",
-    "category": "Potencialmente maligna",
+    "name": "Leukoplakia",
+    "category": "Potentially malignant",
     "rarity": "rare",
-    "desc": "Placa branca não removível, de risco variável. Conduta inclui eliminação de fatores e biópsia/seguimento.",
+    "desc": "A non-removable white plaque with variable risk. Management includes eliminating contributing factors and biopsy or follow-up.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -267,10 +267,10 @@ export const CARDS = [
   },
   {
     "id": "queilite_actinica",
-    "name": "Queilite actínica",
-    "category": "Potencialmente maligna",
+    "name": "Actinic cheilitis",
+    "category": "Potentially malignant",
     "rarity": "rare",
-    "desc": "Alteração crônica do lábio inferior por UV (ressecamento/atrofia). Pode exigir biópsia/ablação.",
+    "desc": "A chronic UV-induced change of the lower lip (dryness or atrophy). May require biopsy or ablation.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -281,10 +281,10 @@ export const CARDS = [
   },
   {
     "id": "lp_reticular",
-    "name": "Líquen plano reticular",
-    "category": "Imunomediada",
+    "name": "Reticular lichen planus",
+    "category": "Immune-mediated",
     "rarity": "rare",
-    "desc": "Estrias brancas (Wickham), geralmente assintomáticas e bilaterais. Requer acompanhamento.",
+    "desc": "White striae (Wickham striae), usually asymptomatic and bilateral. Requires follow-up.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -295,10 +295,10 @@ export const CARDS = [
   },
   {
     "id": "lp_atrofico",
-    "name": "Líquen plano atrófico",
-    "category": "Imunomediada",
+    "name": "Atrophic lichen planus",
+    "category": "Immune-mediated",
     "rarity": "rare",
-    "desc": "Áreas eritematosas/atróficas com desconforto variável e curso crônico.",
+    "desc": "Red or atrophic areas with variable discomfort and a chronic course.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -309,10 +309,10 @@ export const CARDS = [
   },
   {
     "id": "eritema_multiforme",
-    "name": "Eritema multiforme",
-    "category": "Imunomediada",
+    "name": "Erythema multiforme",
+    "category": "Immune-mediated",
     "rarity": "rare",
-    "desc": "Erosões/ulcerações agudas e dolorosas; pode haver envolvimento cutâneo e sintomas sistêmicos.",
+    "desc": "Acute, painful erosions or ulcers; skin involvement and systemic symptoms may occur.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -323,10 +323,10 @@ export const CARDS = [
   },
   {
     "id": "penfigo",
-    "name": "Pênfigo",
-    "category": "Imunomediada",
+    "name": "Pemphigus",
+    "category": "Immune-mediated",
     "rarity": "veryrare",
-    "desc": "Doença bolhosa intraepitelial grave com erosões extensas e dor. Tratamento sistêmico complexo é comum.",
+    "desc": "A severe intraepithelial blistering disease with extensive erosions and pain. Complex systemic treatment is common.",
     "stats": {
       "dor": 3,
       "multiplas": 1,
@@ -337,10 +337,10 @@ export const CARDS = [
   },
   {
     "id": "lupus",
-    "name": "Lúpus",
-    "category": "Imunomediada",
+    "name": "Lupus",
+    "category": "Immune-mediated",
     "rarity": "veryrare",
-    "desc": "Pode cursar com lesões orais variadas e doença sistêmica. Manejo envolve controle sistêmico e seguimento.",
+    "desc": "May present with varied oral lesions and systemic disease. Management involves systemic disease control and follow-up.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -351,10 +351,10 @@ export const CARDS = [
   },
   {
     "id": "lp_erosivo",
-    "name": "Líquen plano erosivo",
-    "category": "Imunomediada",
+    "name": "Erosive lichen planus",
+    "category": "Immune-mediated",
     "rarity": "veryrare",
-    "desc": "Forma dolorosa com áreas ulceradas/eritematosas e estrias brancas. Requer controle e seguimento.",
+    "desc": "A painful form with ulcerated or red areas and white striae. Requires disease control and follow-up.",
     "stats": {
       "dor": 3,
       "multiplas": 1,
@@ -365,10 +365,10 @@ export const CARDS = [
   },
   {
     "id": "paracoccidioidomicose",
-    "name": "Paracoccidioidomicose",
-    "category": "Infecciosa (fúngica)",
+    "name": "Paracoccidioidomycosis",
+    "category": "Infectious (fungal)",
     "rarity": "veryrare",
-    "desc": "Úlceras múltiplas dolorosas com aspecto moriforme e sintomas sistêmicos. Antifúngico prolongado.",
+    "desc": "Multiple painful ulcers with a mulberry-like appearance and systemic symptoms. Prolonged antifungal treatment.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -379,10 +379,10 @@ export const CARDS = [
   },
   {
     "id": "histoplasmose",
-    "name": "Histoplasmose",
-    "category": "Infecciosa (fúngica)",
+    "name": "Histoplasmosis",
+    "category": "Infectious (fungal)",
     "rarity": "veryrare",
-    "desc": "Úlceras crônicas e quadro sistêmico, sobretudo em imunossuprimidos. Requer investigação e terapia sistêmica.",
+    "desc": "Chronic ulcers and systemic manifestations, especially in immunocompromised patients. Requires investigation and systemic therapy.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -393,10 +393,10 @@ export const CARDS = [
   },
   {
     "id": "actinomicose",
-    "name": "Actinomicose",
-    "category": "Infecciosa (bacteriana)",
+    "name": "Actinomycosis",
+    "category": "Infectious (bacterial)",
     "rarity": "veryrare",
-    "desc": "Infecção crônica com abscessos/fístulas. Tratamento prolongado (antibiótico) e às vezes cirurgia.",
+    "desc": "A chronic infection with abscesses or fistulas. Prolonged antibiotic treatment and sometimes surgery.",
     "stats": {
       "dor": 2,
       "multiplas": 0,
@@ -408,9 +408,9 @@ export const CARDS = [
   {
     "id": "ameloblastoma",
     "name": "Ameloblastoma",
-    "category": "Odontogênica (tumor)",
+    "category": "Odontogenic (tumor)",
     "rarity": "veryrare",
-    "desc": "Tumor odontogênico benigno porém localmente agressivo; tratamento cirúrgico pode ser amplo.",
+    "desc": "A benign but locally aggressive odontogenic tumor; extensive surgery may be required.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -421,10 +421,10 @@ export const CARDS = [
   },
   {
     "id": "mixoma",
-    "name": "Mixoma",
-    "category": "Odontogênica (tumor)",
+    "name": "Myxoma",
+    "category": "Odontogenic (tumor)",
     "rarity": "veryrare",
-    "desc": "Lesão intraóssea infiltrativa de crescimento lento e recorrência possível; cirurgia costuma ser extensa.",
+    "desc": "A slow-growing, infiltrative intraosseous lesion that may recur; surgery is often extensive.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -435,10 +435,10 @@ export const CARDS = [
   },
   {
     "id": "queratocisto",
-    "name": "Queratocisto",
-    "category": "Odontogênica (cisto)",
+    "name": "Odontogenic keratocyst",
+    "category": "Odontogenic (cyst)",
     "rarity": "veryrare",
-    "desc": "Cisto odontogênico com potencial de recorrência. Manejo cirúrgico e seguimento são frequentes.",
+    "desc": "An odontogenic cyst with a potential for recurrence. Surgical management and follow-up are common.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -449,10 +449,10 @@ export const CARDS = [
   },
   {
     "id": "adenoma_pleomorfico",
-    "name": "Adenoma pleomórfico",
-    "category": "Glândula salivar (benigno)",
+    "name": "Pleomorphic adenoma",
+    "category": "Salivary gland (benign)",
     "rarity": "veryrare",
-    "desc": "Tumor salivar benigno, crescimento lento. Excisão com margens costuma ser indicada.",
+    "desc": "A slow-growing benign salivary gland tumor. Excision with margins is usually indicated.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -463,10 +463,10 @@ export const CARDS = [
   },
   {
     "id": "warthin",
-    "name": "Tumor de Warthin",
-    "category": "Glândula salivar (benigno)",
+    "name": "Warthin tumor",
+    "category": "Salivary gland (benign)",
     "rarity": "veryrare",
-    "desc": "Tumor benigno tipicamente de parótida, associado a tabagismo. Prognóstico excelente.",
+    "desc": "A benign tumor, typically of the parotid gland, associated with smoking. Excellent prognosis.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -477,10 +477,10 @@ export const CARDS = [
   },
   {
     "id": "tuberculose",
-    "name": "Tuberculose",
-    "category": "Infecciosa (bacteriana)",
+    "name": "Tuberculosis",
+    "category": "Infectious (bacterial)",
     "rarity": "veryrare",
-    "desc": "Úlceras crônicas e sintomas sistêmicos. Necessita confirmação e tratamento sistêmico prolongado.",
+    "desc": "Chronic ulcers and systemic symptoms. Requires confirmation and prolonged systemic treatment.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -491,10 +491,10 @@ export const CARDS = [
   },
   {
     "id": "leishmaniose",
-    "name": "Leishmaniose",
-    "category": "Infecciosa (parasitária)",
+    "name": "Leishmaniasis",
+    "category": "Infectious (parasitic)",
     "rarity": "veryrare",
-    "desc": "Pode causar lesões ulceradas e sintomas sistêmicos conforme forma clínica. Diagnóstico e tratamento específicos.",
+    "desc": "May cause ulcerated lesions and systemic symptoms depending on the clinical form. Requires specific diagnosis and treatment.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -505,10 +505,10 @@ export const CARDS = [
   },
   {
     "id": "eritroplasia",
-    "name": "Eritroplasia",
-    "category": "Potencialmente maligna",
+    "name": "Erythroplakia",
+    "category": "Potentially malignant",
     "rarity": "boss",
-    "desc": "Placa eritematosa bem delimitada, alto risco de displasia/carcinoma. Geralmente exige biópsia e conduta ativa.",
+    "desc": "A well-defined red patch with a high risk of dysplasia or carcinoma. Usually requires biopsy and active management.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -519,10 +519,10 @@ export const CARDS = [
   },
   {
     "id": "cme",
-    "name": "Carcinoma mucoepidermoide",
-    "category": "Maligna (salivar)",
+    "name": "Mucoepidermoid carcinoma",
+    "category": "Malignant (salivary)",
     "rarity": "boss",
-    "desc": "Neoplasia maligna de glândula salivar; tratamento geralmente cirúrgico e pode incluir terapias adjuvantes.",
+    "desc": "A malignant salivary gland tumor; treatment is usually surgical and may include adjuvant therapies.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -533,10 +533,10 @@ export const CARDS = [
   },
   {
     "id": "cce",
-    "name": "Carcinoma de células escamosas",
-    "category": "Maligna",
+    "name": "Squamous cell carcinoma",
+    "category": "Malignant",
     "rarity": "boss",
-    "desc": "Neoplasia maligna mais comum da boca, pode ulcerar e infiltrar. Prognóstico depende do estadiamento precoce.",
+    "desc": "The most common oral malignancy; may ulcerate and infiltrate. Prognosis depends on early staging.",
     "stats": {
       "dor": 2,
       "multiplas": 0,
@@ -547,10 +547,10 @@ export const CARDS = [
   },
   {
     "id": "mucormicose",
-    "name": "Mucormicose",
-    "category": "Infecciosa (fúngica)",
+    "name": "Mucormycosis",
+    "category": "Infectious (fungal)",
     "rarity": "boss",
-    "desc": "Infecção oportunista agressiva com necrose e risco sistêmico alto. Exige manejo urgente e complexo.",
+    "desc": "An aggressive opportunistic infection with necrosis and high systemic risk. Requires urgent, complex management.",
     "stats": {
       "dor": 3,
       "multiplas": 0,
@@ -561,10 +561,10 @@ export const CARDS = [
   },
   {
     "id": "sialolitíase",
-    "name": "Sialolitíase",
+    "name": "Sialolithiasis",
     "category": "Glandular",
     "rarity": "uncommon",
-    "desc": "Obstrução por cálculo com dor e inchaço durante refeições. Manejo pode incluir remoção/abordagem glandular.",
+    "desc": "Obstruction by a stone causing pain and swelling during meals. Management may include stone removal or salivary gland procedures.",
     "stats": {
       "dor": 2,
       "multiplas": 0,
@@ -575,10 +575,10 @@ export const CARDS = [
   },
   {
     "id": "eritema_multiforme_dup",
-    "name": "Eritema multiforme",
-    "category": "Imunomediada",
+    "name": "Erythema multiforme",
+    "category": "Immune-mediated",
     "rarity": "rare",
-    "desc": "Erosões/ulcerações agudas e dolorosas; pode haver sintomas sistêmicos e acometimento labial/cutâneo.",
+    "desc": "Acute, painful erosions or ulcers; systemic symptoms and lip or skin involvement may occur.",
     "stats": {
       "dor": 2,
       "multiplas": 1,
@@ -589,10 +589,10 @@ export const CARDS = [
   },
   {
     "id": "adenoma_pleomorfico_dup",
-    "name": "Adenoma pleomórfico",
-    "category": "Glândula salivar (benigno)",
+    "name": "Pleomorphic adenoma",
+    "category": "Salivary gland (benign)",
     "rarity": "veryrare",
-    "desc": "Tumor benigno de glândula salivar com crescimento lento. Excisão com margens é comum.",
+    "desc": "A slow-growing benign salivary gland tumor. Excision with margins is common.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -603,10 +603,10 @@ export const CARDS = [
   },
   {
     "id": "tumor_warthin_dup",
-    "name": "Tumor de Warthin",
-    "category": "Glândula salivar (benigno)",
+    "name": "Warthin tumor",
+    "category": "Salivary gland (benign)",
     "rarity": "veryrare",
-    "desc": "Tumor benigno de parótida, frequentemente em tabagistas. Prognóstico muito bom.",
+    "desc": "A benign parotid tumor, often found in smokers. Very good prognosis.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -617,10 +617,10 @@ export const CARDS = [
   },
   {
     "id": "estomatite_nicotinica_dup",
-    "name": "Estomatite nicotínica",
-    "category": "Reacional/Tabaco",
+    "name": "Nicotine stomatitis",
+    "category": "Reactive/tobacco-related",
     "rarity": "uncommon",
-    "desc": "Alteração do palato associada ao calor do fumo; melhora com cessação.",
+    "desc": "A change in the palate associated with heat from smoking; improves with smoking cessation.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
