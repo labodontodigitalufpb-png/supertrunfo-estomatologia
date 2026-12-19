@@ -87,7 +87,13 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 0
     },
-    "image": null
+    "image": "assets/lesions/atlas-ulceracao_aftosa.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 1,
+      "label": "Ulceração aftosa",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "herpes_recorrente",
@@ -117,7 +123,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-candidose.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 2,
+      "label": "Candidose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sialoadenite",
@@ -132,7 +144,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-sialoadenite.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 3,
+      "label": "Sialoadenite",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sialolitiase",
@@ -147,7 +165,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 0
     },
-    "image": null
+    "image": "assets/lesions/atlas-sialolitiase.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 4,
+      "label": "Sialolitíase",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "hemangioma",
@@ -162,7 +186,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-hemangioma.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 5,
+      "label": "Hemangioma",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "neuroma_traumatico",
@@ -192,7 +222,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-neurofibroma.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 6,
+      "label": "Neurofibroma",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "hiperplasia_fibrosa_inflamatoria",
@@ -222,7 +258,13 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 0
     },
-    "image": null
+    "image": "assets/lesions/atlas-lipoma.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 7,
+      "label": "Lipoma",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "estomatite_nicotinica",
@@ -252,7 +294,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": null
+    "image": "assets/lesions/atlas-penfigoide.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 8,
+      "label": "Penfigoide",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sifilis",
@@ -267,7 +315,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-sifilis.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 9,
+      "label": "Sífilis",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "leucoplasia",
@@ -342,7 +396,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-eritema_multiforme.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 10,
+      "label": "Eritema multiforme",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "penfigo",
@@ -357,7 +417,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 3
     },
-    "image": null
+    "image": "assets/lesions/atlas-penfigo.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 11,
+      "label": "Pênfigo",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "lupus",
@@ -372,7 +438,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": null
+    "image": "assets/lesions/atlas-lupus.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 12,
+      "label": "Lúpus",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "lp_erosivo",
@@ -402,7 +474,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": null
+    "image": "assets/lesions/atlas-paracoccidioidomicose.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 13,
+      "label": "Paracoccidioidomicose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "histoplasmose",
@@ -417,7 +495,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": null
+    "image": "assets/lesions/atlas-histoplasmose.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 14,
+      "label": "Histoplasmose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "actinomicose",
@@ -522,7 +606,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": null
+    "image": "assets/lesions/atlas-tuberculose.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 15,
+      "label": "Tuberculose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "leishmaniose",
@@ -537,7 +627,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": null
+    "image": "assets/lesions/atlas-leishmaniose.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 16,
+      "label": "Leishmaniose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "eritroplasia",
@@ -552,7 +648,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 3
     },
-    "image": null
+    "image": "assets/lesions/atlas-eritroplasia.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 17,
+      "label": "Eritroplasia",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "cme",
@@ -582,7 +684,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 3
     },
-    "image": null
+    "image": "assets/lesions/atlas-cce.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 18,
+      "label": "Carcinoma de células escamosas",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "mucormicose",
@@ -597,7 +705,13 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 3
     },
-    "image": null
+    "image": "assets/lesions/atlas-mucormicose.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 19,
+      "label": "Mucormicose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sialolitíase",
@@ -612,7 +726,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 0
     },
-    "image": null
+    "image": "assets/lesions/atlas-sialolitiase.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 4,
+      "label": "Sialolitíase",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "eritema_multiforme_dup",
@@ -627,7 +747,13 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": null
+    "image": "assets/lesions/atlas-eritema_multiforme.jpg",
+    "imageSource": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 10,
+      "label": "Eritema multiforme",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "adenoma_pleomorfico_dup",

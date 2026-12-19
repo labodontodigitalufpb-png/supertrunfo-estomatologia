@@ -32,8 +32,14 @@
   {
     "id": "ulceracao_aftosa",
     "name": "Aphthous ulceration",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-ulceracao_aftosa.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 1,
+      "label": "Ulceração aftosa",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "herpes_recorrente",
@@ -44,26 +50,50 @@
   {
     "id": "candidose",
     "name": "Candidiasis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-candidose.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 2,
+      "label": "Candidose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sialoadenite",
     "name": "Sialadenitis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-sialoadenite.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 3,
+      "label": "Sialoadenite",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sialolitiase",
     "name": "Sialolithiasis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-sialolitiase.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 4,
+      "label": "Sialolitíase",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "hemangioma",
     "name": "Hemangioma",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-hemangioma.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 5,
+      "label": "Hemangioma",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "neuroma_traumatico",
@@ -74,8 +104,14 @@
   {
     "id": "neurofibroma",
     "name": "Neurofibroma",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-neurofibroma.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 6,
+      "label": "Neurofibroma",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "hiperplasia_fibrosa_inflamatoria",
@@ -86,8 +122,14 @@
   {
     "id": "lipoma",
     "name": "Lipoma",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-lipoma.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 7,
+      "label": "Lipoma",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "estomatite_nicotinica",
@@ -98,14 +140,26 @@
   {
     "id": "penfigoide",
     "name": "Pemphigoid",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-penfigoide.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 8,
+      "label": "Penfigoide",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "sifilis",
     "name": "Syphilis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-sifilis.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 9,
+      "label": "Sífilis",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "leucoplasia",
@@ -134,20 +188,38 @@
   {
     "id": "eritema_multiforme",
     "name": "Erythema multiforme",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-eritema_multiforme.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 10,
+      "label": "Eritema multiforme",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "penfigo",
     "name": "Pemphigus",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-penfigo.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 11,
+      "label": "Pênfigo",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "lupus",
     "name": "Lupus",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-lupus.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 12,
+      "label": "Lúpus",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "lp_erosivo",
@@ -158,14 +230,26 @@
   {
     "id": "paracoccidioidomicose",
     "name": "Paracoccidioidomycosis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-paracoccidioidomicose.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 13,
+      "label": "Paracoccidioidomicose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "histoplasmose",
     "name": "Histoplasmosis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-histoplasmose.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 14,
+      "label": "Histoplasmose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "actinomicose",
@@ -206,20 +290,38 @@
   {
     "id": "tuberculose",
     "name": "Tuberculosis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-tuberculose.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 15,
+      "label": "Tuberculose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "leishmaniose",
     "name": "Leishmaniasis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-leishmaniose.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 16,
+      "label": "Leishmaniose",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "eritroplasia",
     "name": "Erythroplakia",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-eritroplasia.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 17,
+      "label": "Eritroplasia",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "cme",
@@ -230,13 +332,25 @@
   {
     "id": "cce",
     "name": "Squamous cell carcinoma",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-cce.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 18,
+      "label": "Carcinoma de células escamosas",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "mucormicose",
     "name": "Mucormycosis",
-    "status": "blocked_by_image_generator",
-    "image": null
+    "status": "provided_atlas",
+    "image": "assets/lesions/atlas-mucormicose.jpg",
+    "source": {
+      "document": "Atlas_lesoes_orais.pdf",
+      "page": 19,
+      "label": "Mucormicose",
+      "type": "ai_simulation"
+    }
   }
 ]
