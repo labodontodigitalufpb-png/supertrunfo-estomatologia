@@ -5,6 +5,7 @@
 - styles.css
 - cards.js
 - mp.js
+- rules.mjs
 
 ## 2) Firebase (obrigatório)
 No Firebase Console:
@@ -44,3 +45,12 @@ Acesse: http://localhost:8000
 Modo competitivo:
 - Antes do reveal, cada jogador vê apenas a própria carta.
 - Após o reveal, ambos veem o confronto (snapshot da rodada).
+
+## 6) Updated game balance
+- Pain scores presence only: 0 = absent, 1 = present. Intensity gives no additional points.
+- The higher chosen attribute still wins. If it ties, systemic involvement decides the round.
+- If the chosen attribute and systemic involvement both tie, each player keeps their card.
+- Systemic involvement is shown first; pain is shown last.
+- These are game balance values, not clinical severity scores.
+
+Validation: node --test tests/rules.test.mjs

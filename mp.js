@@ -5,6 +5,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
 
 import { CARDS } from "./cards.js";
+import { ATTRS, compareRound } from "./rules.mjs";
 
 /**
  * ✅ COLE AQUI o firebaseConfig do seu app Web (Firebase Console → Project settings → Web app)
@@ -25,14 +26,6 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 
 const $ = (id)=>document.getElementById(id);
-
-const ATTRS = [
-  { key:"dor", label:"😖 Pain", hint:"(0–3)" },
-  { key:"multiplas", label:"🔁 Multiple lesions", hint:"(0/1)" },
-  { key:"sistemico", label:"🌍 Systemic involvement", hint:"(0/1)" },
-  { key:"complexo", label:"🏥 Complex treatment", hint:"(0–2)" },
-  { key:"prognostico", label:"🔮 Prognosis", hint:"(0–3)" },
-];
 
 const cardById = new Map(CARDS.map(c=>[c.id,c]));
 
@@ -282,8 +275,8 @@ async function reveal(){
     const c1 = cardById.get(p1TopId);
     const c2 = cardById.get(p2TopId);
 
-    const v1 = c1.stats[attr];
-    const v2 = c2.stats[attr];
+    const comparison = compareRound(c1, c2, attr);
+    const { v1, v2, systemic1, systemic2, usedSystemicTieBreak } = comparison;
 
     let lastResult = "";
     let turn = room.turn;
@@ -293,20 +286,24 @@ async function reveal(){
     let p1Wins = room.p1.wins || 0;
     let p2Wins = room.p2.wins || 0;
 
-    if(v1 > v2){
-      lastResult = `✅ ${room.p1.name} won (${v1} > ${v2}).`;
+    if(comparison.winner > 0){
+      lastResult = usedSystemicTieBreak
+        ? `✅ ${room.p1.name} won on systemic involvement (${systemic1} > ${systemic2}); chosen attribute tied (${v1} = ${v2}).`
+        : `✅ ${room.p1.name} won (${v1} > ${v2}).`;
       p1Wins++;
       p1Deck.push(p1Deck.shift());
       p1Deck.push(p2Deck.shift());
       turn = "p1";
-    } else if(v2 > v1){
-      lastResult = `✅ ${room.p2.name} won (${v2} > ${v1}).`;
+    } else if(comparison.winner < 0){
+      lastResult = usedSystemicTieBreak
+        ? `✅ ${room.p2.name} won on systemic involvement (${systemic2} > ${systemic1}); chosen attribute tied (${v1} = ${v2}).`
+        : `✅ ${room.p2.name} won (${v2} > ${v1}).`;
       p2Wins++;
       p2Deck.push(p2Deck.shift());
       p2Deck.push(p1Deck.shift());
       turn = "p2";
     } else {
-      lastResult = `🤝 Tie (${v1} = ${v2}).`;
+      lastResult = `🤝 Tie: chosen attribute (${v1} = ${v2}) and systemic involvement (${systemic1} = ${systemic2}).`;
       p1Deck.push(p1Deck.shift());
       p2Deck.push(p2Deck.shift());
       turn = (room.turn==="p1") ? "p2" : "p1";

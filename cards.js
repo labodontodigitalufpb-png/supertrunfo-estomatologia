@@ -81,7 +81,7 @@ export const CARDS = [
     "rarity": "common",
     "desc": "A recurrent, painful, superficial ulcer with a whitish base and regular borders. Self-limiting course.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 0,
       "complexo": 0,
@@ -102,7 +102,7 @@ export const CARDS = [
     "rarity": "uncommon",
     "desc": "Recurrent painful vesicles or ulcers, mainly on keratinized mucosa. Self-limiting course.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 0,
       "complexo": 0,
@@ -138,7 +138,7 @@ export const CARDS = [
     "rarity": "uncommon",
     "desc": "Pain and swelling in a salivary gland, with possible fever or malaise. May be infectious or obstructive.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 1,
       "complexo": 1,
@@ -159,7 +159,7 @@ export const CARDS = [
     "rarity": "uncommon",
     "desc": "Obstruction by a stone causing pain and swelling, often during meals (commonly in the submandibular gland).",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
@@ -201,7 +201,7 @@ export const CARDS = [
     "rarity": "uncommon",
     "desc": "A painful nodule along a nerve following trauma or surgery. Tenderness on palpation is common.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 0,
@@ -288,7 +288,7 @@ export const CARDS = [
     "rarity": "rare",
     "desc": "A subepithelial blistering disease with erosions or ulcers; may affect the gingiva. May require immunosuppression.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 1,
       "complexo": 2,
@@ -390,7 +390,7 @@ export const CARDS = [
     "rarity": "rare",
     "desc": "Acute, painful erosions or ulcers; skin involvement and systemic symptoms may occur.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 1,
       "complexo": 1,
@@ -411,7 +411,7 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "A severe intraepithelial blistering disease with extensive erosions and pain. Complex systemic treatment is common.",
     "stats": {
-      "dor": 3,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 1,
       "complexo": 2,
@@ -453,7 +453,7 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "A painful form with ulcerated or red areas and white striae. Requires disease control and follow-up.",
     "stats": {
-      "dor": 3,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 0,
       "complexo": 1,
@@ -468,7 +468,7 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "Multiple painful ulcers with a mulberry-like appearance and systemic symptoms. Prolonged antifungal treatment.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 1,
       "complexo": 2,
@@ -510,7 +510,7 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "A chronic infection with abscesses or fistulas. Prolonged antibiotic treatment and sometimes surgery.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 1,
       "complexo": 2,
@@ -621,7 +621,7 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "May cause ulcerated lesions and systemic symptoms depending on the clinical form. Requires specific diagnosis and treatment.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 1,
       "complexo": 2,
@@ -678,7 +678,7 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "The most common oral malignancy; may ulcerate and infiltrate. Prognosis depends on early staging.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 1,
       "complexo": 2,
@@ -699,7 +699,7 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "An aggressive opportunistic infection with necrosis and high systemic risk. Requires urgent, complex management.",
     "stats": {
-      "dor": 3,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 1,
       "complexo": 2,
@@ -720,7 +720,7 @@ export const CARDS = [
     "rarity": "uncommon",
     "desc": "Obstruction by a stone causing pain and swelling during meals. Management may include stone removal or salivary gland procedures.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
@@ -741,7 +741,7 @@ export const CARDS = [
     "rarity": "rare",
     "desc": "Acute, painful erosions or ulcers; systemic symptoms and lip or skin involvement may occur.",
     "stats": {
-      "dor": 2,
+      "dor": 1,
       "multiplas": 1,
       "sistemico": 1,
       "complexo": 1,
