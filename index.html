@@ -18,11 +18,6 @@
   </header>
 
   <main class="wrap">
-    <aside class="scoring-notice" aria-label="Attribute scoring">
-      <strong>Attribute scoring</strong>
-      <span>🌍 Systemic involvement: <b>0 or 3 points</b> · wins ties</span>
-      <span>😖 Pain: <b>0 or 1 point</b> · presence only</span>
-    </aside>
     <section class="panel" id="lobby">
       <h2>Room</h2>
 
@@ -43,6 +38,20 @@
 
       <p class="muted" id="lobbyMsg"></p>
 
+      <details class="help" open>
+        <summary>User instructions</summary>
+        <p><b>Goal:</b> collect all the cards.</p>
+        <ol>
+          <li>Enter your name and click <b>Create room</b>. Share the room code with the other player.</li>
+          <li>The second player enters their name and the room code, then clicks <b>Join room</b>.</li>
+          <li>Once both players have joined, check whose turn it is. On your turn, read your card and choose one attribute.</li>
+          <li>Either player can click <b>Reveal</b>. The higher value in the chosen attribute wins both cards.</li>
+          <li>Click <b>Next round</b> to continue. The winner chooses the next attribute; after a full tie, the turn alternates.</li>
+        </ol>
+        <p><b>Systemic involvement:</b> 0 or 3 points. If the chosen attribute ties, higher systemic involvement wins. If both also tie on systemic involvement, each player keeps their card and moves it to the bottom of their deck.</p>
+        <p><b>Pain:</b> 0 or 1 point, based on presence only. Greater pain intensity gives no extra points.</p>
+        <p><b>Card images:</b> your opponent’s card stays hidden until Reveal. Click a visible image to enlarge it.</p>
+      </details>
     </section>
 
     <section class="panel hidden" id="game">
