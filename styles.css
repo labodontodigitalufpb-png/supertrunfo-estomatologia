@@ -18,6 +18,9 @@
 *{box-sizing:border-box}
 body{
   margin:0;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
   font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
   background:var(--bg);
   font-size:16px;
@@ -35,18 +38,18 @@ body{
   position:sticky; top:0; z-index:5;
 }
 
-.brand{display:flex; gap:12px; align-items:center}
+.brand{display:flex; gap:16px; align-items:center; min-width:0}
 .logo{
-  width:42px; height:42px; border-radius:12px;
-  display:grid; place-items:center;
-  background:#dbeafe;
-  border:1px solid #93b4d4;
-  font-size:22px;
+  display:block;
+  width:112px; height:112px; flex-shrink:0;
+  object-fit:contain;
+  border-radius:12px;
+  border:1px solid var(--line);
 }
 .title{font-weight:900; letter-spacing:.3px}
 .subtitle{color:var(--muted); font-size:14px}
 
-.wrap{max-width:1080px; margin:0 auto; padding:16px}
+.wrap{width:100%; max-width:1080px; margin:0 auto; padding:16px; flex:1}
 
 .panel{
   background:#f5f6f8;
@@ -222,3 +225,9 @@ button.mini{
 .stat[data-attr="sistemico"]{background:#e6f0f8; border-color:#93b4d4}
 .stat[data-attr="sistemico"] .value{font-size:22px}
 .stat[data-attr="dor"] .value{color:var(--muted)}
+
+.site-footer{padding:18px 16px; border-top:1px solid var(--line); background:#e5e9ef; color:var(--muted); text-align:center; font-size:14px}
+@media(max-width:600px){
+  .logo{width:80px; height:80px}
+  .brand{gap:12px}
+}
