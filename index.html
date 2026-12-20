@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>SuperTrunfo • Oral Medicine (Online)</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261219-s3p1" />
 </head>
 <body>
   <header class="topbar">
@@ -18,6 +18,11 @@
   </header>
 
   <main class="wrap">
+    <aside class="scoring-notice" aria-label="Attribute scoring">
+      <strong>Attribute scoring</strong>
+      <span>🌍 Systemic involvement: <b>0 or 3 points</b> · wins ties</span>
+      <span>😖 Pain: <b>0 or 1 point</b> · presence only</span>
+    </aside>
     <section class="panel" id="lobby">
       <h2>Room</h2>
 
@@ -91,22 +96,22 @@
           <summary>Quick guide</summary>
           <p><b>Goal:</b> collect all the cards.</p>
           <p><b>Turn:</b> the player whose turn it is chooses one attribute. Then click <b>Reveal</b>. The higher value wins and takes both cards.</p>
-          <p><b>Systemic priority:</b> if the chosen attribute ties, the card with higher systemic involvement wins. If systemic involvement also ties, each player keeps their card (both cards move to the bottom of their respective decks).</p>
+          <p><b>Systemic priority:</b> scores 0 when absent or 3 when present. If the chosen attribute ties, the card with higher systemic involvement wins. If systemic involvement also ties, each player keeps their card (both cards move to the bottom of their respective decks).</p>
           <p><b>Pain:</b> scores presence only (0 = absent, 1 = present). Greater pain intensity gives no extra points. These are game balance values, not clinical severity scores.</p>
           <p><b>Learning mode:</b> before revealing, read the short clinical description.</p>
           <p><b>Images:</b> AI-generated simulations, not patient photographs. Images from the supplied atlas include their source page in the caption and retain their original labels. Clinical accuracy has not been validated; these illustrations are not diagnostic references.</p>
           <ul>
-            <li>🌍 Systemic involvement (0/1) — decides ties in the chosen attribute</li>
+            <li>🌍 Systemic involvement (0 or 3) — decides ties in the chosen attribute</li>
             <li>🏥 Complex treatment (0–2)</li>
             <li>🔮 Prognosis (0–3) — higher means worse (a “stronger” card in the game)</li>
             <li>🔁 Multiple lesions (0/1)</li>
-            <li>😖 Pain (0/1) — presence only</li>
+            <li>😖 Pain (0 or 1) — presence only</li>
           </ul>
         </details>
       </section>
     </section>
   </main>
 
-  <script type="module" src="mp.js"></script>
+  <script type="module" src="mp.js?v=20261219-s3p1"></script>
 </body>
 </html>

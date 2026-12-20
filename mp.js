@@ -4,8 +4,8 @@ import {
   getFirestore, doc, setDoc, getDoc, updateDoc, onSnapshot, runTransaction, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
 
-import { CARDS } from "./cards.js";
-import { ATTRS, compareRound } from "./rules.mjs";
+import { CARDS } from "./cards.js?v=20261219-s3p1";
+import { ATTRS, compareRound } from "./rules.mjs?v=20261219-s3p1";
 
 /**
  * ✅ COLE AQUI o firebaseConfig do seu app Web (Firebase Console → Project settings → Web app)
@@ -71,7 +71,7 @@ function createCardHTML(card, hidden=false){
       <div class="hidden-illustration" aria-hidden="true">?</div>
       <div class="stats">
         ${ATTRS.map(a=>`
-          <div class="stat">
+          <div class="stat" data-attr="${a.key}">
             <div class="label">${a.label} <small>${a.hint}</small></div>
             <div class="value">?</div>
           </div>`).join("")}
@@ -97,7 +97,7 @@ function createCardHTML(card, hidden=false){
     <div class="card-desc">${card.desc}</div>
     <div class="stats">
       ${ATTRS.map(a=>`
-        <div class="stat">
+        <div class="stat" data-attr="${a.key}">
           <div class="label">${a.label} <small>${a.hint}</small></div>
           <div class="value">${card.stats[a.key]}</div>
         </div>`).join("")}

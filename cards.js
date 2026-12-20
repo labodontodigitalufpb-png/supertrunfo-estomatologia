@@ -119,7 +119,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 1,
       "prognostico": 1
     },
@@ -140,7 +140,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 0,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 1,
       "prognostico": 1
     },
@@ -294,7 +294,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -315,7 +315,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 1,
       "prognostico": 1
     },
@@ -396,7 +396,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 1,
       "prognostico": 1
     },
@@ -417,7 +417,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 3
     },
@@ -438,7 +438,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -474,7 +474,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -495,7 +495,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -516,7 +516,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 0,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 1
     },
@@ -606,7 +606,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -627,7 +627,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -669,7 +669,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 0,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
     },
@@ -684,7 +684,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 0,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 3
     },
@@ -705,7 +705,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 0,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 2,
       "prognostico": 3
     },
@@ -747,7 +747,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 1,
+      "sistemico": 3,
       "complexo": 1,
       "prognostico": 1
     },

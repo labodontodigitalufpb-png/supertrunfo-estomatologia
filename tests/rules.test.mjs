@@ -18,6 +18,13 @@ test('pain is presence only and systemic involvement is presented first', () => 
   assert.equal(ATTRS.at(-1).key, 'dor');
 });
 
+test('systemic involvement is worth three points when present', () => {
+  assert.ok(CARDS.every(card => [0, 3].includes(card.stats.sistemico)));
+  assert.equal(byId.get('lupus').stats.sistemico, 3);
+  assert.equal(byId.get('lp_erosivo').stats.sistemico, 0);
+  assert.match(ATTRS[0].hint, /0 or 3/);
+});
+
 test('systemic involvement wins when the chosen pain attribute ties', () => {
   const result = compareRound(byId.get('lp_erosivo'), byId.get('lupus'), 'dor');
   assert.equal(result.v1, 1);

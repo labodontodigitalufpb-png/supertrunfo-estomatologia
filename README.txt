@@ -48,6 +48,7 @@ Modo competitivo:
 
 ## 6) Updated game balance
 - Pain scores presence only: 0 = absent, 1 = present. Intensity gives no additional points.
+- Systemic involvement scores 0 when absent or 3 when present.
 - The higher chosen attribute still wins. If it ties, systemic involvement decides the round.
 - If the chosen attribute and systemic involvement both tie, each player keeps their card.
 - Systemic involvement is shown first; pain is shown last.
