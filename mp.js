@@ -92,7 +92,7 @@ function createCardHTML(card, hidden=false){
       <a href="${card.image}" target="_blank" rel="noopener" aria-label="View AI-generated illustration of ${card.name}">
         <img class="lesion-image" src="${card.image}" alt="AI-generated clinical illustration of ${card.name}" width="960" height="720" loading="lazy" decoding="async" />
       </a>
-      <figcaption>AI-generated clinical illustration${card.imageSource ? ` • Supplied atlas, p. ${card.imageSource.page}` : ""}</figcaption>
+      <figcaption>AI-generated clinical illustration${card.imageSource ? (card.imageSource.page ? ` • Supplied atlas, p. ${card.imageSource.page}` : " • User-supplied image") : ""}</figcaption>
     </figure>` : `<p class="image-unavailable">Clinical illustration unavailable.</p>`}
     <div class="card-desc">${card.desc}</div>
     <div class="stats">

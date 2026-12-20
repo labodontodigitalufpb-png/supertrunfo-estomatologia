@@ -4,8 +4,10 @@ All 45 cards now have illustrations, with 40 unique images. These are AI-generat
 
 ## Image origins
 
-- **21 images generated for this app:** generated with the built-in image generation tool. Their briefs are recorded in `prompts.json`; optimized JPEG copies are used by 24 cards.
+- **20 active images generated for this app:** generated with the built-in image generation tool. Their briefs are recorded in `prompts.json`; optimized JPEG copies are used by 23 cards.
 - **19 images from the user-supplied atlas:** extracted from `Atlas_lesoes_orais.pdf`, whose document title is “Lesões da cavidade oral | Simulações didáticas por IA”. These complete the remaining 21 cards, including duplicates. The original embedded illustration labels and AI disclosures are preserved. The page footer is outside the extracted image. JPEG copies have been resized to 960 pixels wide for the web.
+
+**1 separately supplied image:** `Epulis Fissuratum in an Edentulous Jaw.png` replaces the inflammatory fibrous hyperplasia image. The supplied PNG is copied intact, including its original label and AI disclosure. Its origin and SHA-256 are recorded in `manifest.json`. The earlier generated JPEG remains as a superseded asset and is not displayed.
 
 `atlas-sources.json` records the source document's SHA-256, page number, original lesion label, and image filename for every imported illustration. The association follows the atlas's printed labels, without inferring a diagnosis from an image. The full 81 MB PDF is not distributed with the app.
 

@@ -243,7 +243,11 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 0
     },
-    "image": "assets/lesions/hiperplasia_fibrosa_inflamatoria.jpg"
+    "image": "assets/lesions/provided-hiperplasia_fibrosa_inflamatoria.png",
+    "imageSource": {
+      "document": "Epulis Fissuratum in an Edentulous Jaw.png",
+      "type": "ai_simulation"
+    }
   },
   {
     "id": "lipoma",

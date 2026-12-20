@@ -116,8 +116,13 @@
   {
     "id": "hiperplasia_fibrosa_inflamatoria",
     "name": "Inflammatory fibrous hyperplasia",
-    "status": "generated",
-    "image": "assets/lesions/hiperplasia_fibrosa_inflamatoria.jpg"
+    "status": "provided_image",
+    "image": "assets/lesions/provided-hiperplasia_fibrosa_inflamatoria.png",
+    "source": {
+      "document": "Epulis Fissuratum in an Edentulous Jaw.png",
+      "type": "ai_simulation",
+      "sha256": "0c34073038b4b317d570ad7f00ed85f2e97f92b3cbde250556136405135dce77"
+    }
   },
   {
     "id": "lipoma",
