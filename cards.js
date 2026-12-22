@@ -12,7 +12,9 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 0
     },
-    "image": "assets/lesions/macula_melanotica.jpg"
+    "image": "assets/lesions/macula_melanotica.jpg",
+    "clinicalProfile": "macula_melanotica",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "hiperplasia_fibrosa",
@@ -24,10 +26,12 @@ export const CARDS = [
       "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/hiperplasia_fibrosa.jpg"
+    "image": "assets/lesions/hiperplasia_fibrosa.jpg",
+    "clinicalProfile": "hiperplasia_fibrosa",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "papiloma_escamoso",
@@ -39,10 +43,12 @@ export const CARDS = [
       "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/papiloma_escamoso.jpg"
+    "image": "assets/lesions/papiloma_escamoso.jpg",
+    "clinicalProfile": "papiloma_escamoso",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "mucocele",
@@ -51,13 +57,15 @@ export const CARDS = [
     "rarity": "common",
     "desc": "A fluctuant swelling, common on the lower lip, associated with trauma to minor salivary glands.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/mucocele.jpg"
+    "image": "assets/lesions/mucocele.jpg",
+    "clinicalProfile": "mucocele",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "estomatite_protetica",
@@ -66,13 +74,15 @@ export const CARDS = [
     "rarity": "common",
     "desc": "Redness beneath a denture, often associated with Candida and inadequate hygiene. Improves with denture adjustment and hygiene.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/estomatite_protetica.jpg"
+    "image": "assets/lesions/estomatite_protetica.jpg",
+    "clinicalProfile": "estomatite_protetica",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "ulceracao_aftosa",
@@ -84,8 +94,8 @@ export const CARDS = [
       "dor": 1,
       "multiplas": 1,
       "sistemico": 0,
-      "complexo": 0,
-      "prognostico": 0
+      "complexo": 1,
+      "prognostico": 1
     },
     "image": "assets/lesions/atlas-ulceracao_aftosa.jpg",
     "imageSource": {
@@ -93,7 +103,9 @@ export const CARDS = [
       "page": 1,
       "label": "Ulceração aftosa",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "ulceracao_aftosa",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "herpes_recorrente",
@@ -105,23 +117,25 @@ export const CARDS = [
       "dor": 1,
       "multiplas": 1,
       "sistemico": 0,
-      "complexo": 0,
-      "prognostico": 0
+      "complexo": 1,
+      "prognostico": 1
     },
-    "image": "assets/lesions/herpes_recorrente.jpg"
+    "image": "assets/lesions/herpes_recorrente.jpg",
+    "clinicalProfile": "herpes_recorrente",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "candidose",
-    "name": "Candidiasis",
+    "name": "Oral candidiasis",
     "category": "Infectious (fungal)",
     "rarity": "uncommon",
-    "desc": "Removable white plaques and/or redness with a burning sensation. Associated with dentures, antibiotics, and immunosuppression.",
+    "desc": "A superficial fungal infection causing white plaques or red areas, sometimes with burning. Local risk factors are common; oral disease does not by itself establish systemic infection.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 1,
-      "prognostico": 1
+      "prognostico": 0
     },
     "image": "assets/lesions/atlas-candidose.jpg",
     "imageSource": {
@@ -129,7 +143,9 @@ export const CARDS = [
       "page": 2,
       "label": "Candidose",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "candidose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "sialoadenite",
@@ -140,9 +156,9 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 0,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 1,
-      "prognostico": 1
+      "prognostico": 0
     },
     "image": "assets/lesions/atlas-sialoadenite.jpg",
     "imageSource": {
@@ -150,7 +166,9 @@ export const CARDS = [
       "page": 3,
       "label": "Sialoadenite",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "sialoadenite",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "sialolitiase",
@@ -171,7 +189,9 @@ export const CARDS = [
       "page": 4,
       "label": "Sialolitíase",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "sialolitiase",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "hemangioma",
@@ -181,10 +201,10 @@ export const CARDS = [
     "desc": "A compressible, reddish-purple lesion. Management varies (observation, sclerotherapy, or excision).",
     "stats": {
       "dor": 0,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
-      "prognostico": 1
+      "prognostico": 0
     },
     "image": "assets/lesions/atlas-hemangioma.jpg",
     "imageSource": {
@@ -192,7 +212,9 @@ export const CARDS = [
       "page": 5,
       "label": "Hemangioma",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "hemangioma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "neuroma_traumatico",
@@ -204,10 +226,12 @@ export const CARDS = [
       "dor": 1,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/neuroma_traumatico.jpg"
+    "image": "assets/lesions/neuroma_traumatico.jpg",
+    "clinicalProfile": "neuroma_traumatico",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "neurofibroma",
@@ -217,10 +241,10 @@ export const CARDS = [
     "desc": "A usually asymptomatic submucosal nodule; multiple lesions may occur in neurofibromatosis.",
     "stats": {
       "dor": 0,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
-      "prognostico": 1
+      "prognostico": 0
     },
     "image": "assets/lesions/atlas-neurofibroma.jpg",
     "imageSource": {
@@ -228,7 +252,9 @@ export const CARDS = [
       "page": 6,
       "label": "Neurofibroma",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "neurofibroma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "hiperplasia_fibrosa_inflamatoria",
@@ -237,17 +263,19 @@ export const CARDS = [
     "rarity": "uncommon",
     "desc": "Tissue folds or fibrosis caused by denture trauma, with inflammation and variable local discomfort.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
     "image": "assets/lesions/provided-hiperplasia_fibrosa_inflamatoria.png",
     "imageSource": {
       "document": "Epulis Fissuratum in an Edentulous Jaw.png",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "hiperplasia_fibrosa_inflamatoria",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "lipoma",
@@ -259,7 +287,7 @@ export const CARDS = [
       "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 0,
+      "complexo": 1,
       "prognostico": 0
     },
     "image": "assets/lesions/atlas-lipoma.jpg",
@@ -268,7 +296,9 @@ export const CARDS = [
       "page": 7,
       "label": "Lipoma",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "lipoma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "estomatite_nicotinica",
@@ -283,20 +313,22 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 0
     },
-    "image": "assets/lesions/estomatite_nicotinica.jpg"
+    "image": "assets/lesions/estomatite_nicotinica.jpg",
+    "clinicalProfile": "estomatite_nicotinica",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "penfigoide",
-    "name": "Pemphigoid",
+    "name": "Oral mucous membrane pemphigoid",
     "category": "Immune-mediated",
     "rarity": "rare",
-    "desc": "A subepithelial blistering disease with erosions or ulcers; may affect the gingiva. May require immunosuppression.",
+    "desc": "A chronic autoimmune blistering disease causing oral erosions and desquamative gingivitis. This card represents oral-predominant disease without ocular or airway involvement.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 3,
-      "complexo": 2,
-      "prognostico": 2
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 1
     },
     "image": "assets/lesions/atlas-penfigoide.jpg",
     "imageSource": {
@@ -304,20 +336,22 @@ export const CARDS = [
       "page": 8,
       "label": "Penfigoide",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "penfigoide",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "sifilis",
-    "name": "Syphilis",
+    "name": "Secondary syphilis",
     "category": "Infectious (bacterial)",
     "rarity": "rare",
-    "desc": "May cause ulcers and plaques; manifestations vary by stage. Requires serologic testing and systemic treatment.",
+    "desc": "A systemic bacterial infection that can cause multiple, often painless oral mucous patches. Appropriate antibiotic treatment is usually effective.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 1,
       "sistemico": 3,
       "complexo": 1,
-      "prognostico": 1
+      "prognostico": 0
     },
     "image": "assets/lesions/atlas-sifilis.jpg",
     "imageSource": {
@@ -325,7 +359,9 @@ export const CARDS = [
       "page": 9,
       "label": "Sífilis",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "sifilis",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "leucoplasia",
@@ -335,12 +371,14 @@ export const CARDS = [
     "desc": "A non-removable white plaque with variable risk. Management includes eliminating contributing factors and biopsy or follow-up.",
     "stats": {
       "dor": 0,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 2
     },
-    "image": "assets/lesions/leucoplasia.jpg"
+    "image": "assets/lesions/leucoplasia.jpg",
+    "clinicalProfile": "leucoplasia",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "queilite_actinica",
@@ -355,7 +393,9 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 2
     },
-    "image": "assets/lesions/queilite_actinica.jpg"
+    "image": "assets/lesions/queilite_actinica.jpg",
+    "clinicalProfile": "queilite_actinica",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "lp_reticular",
@@ -370,7 +410,9 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 1
     },
-    "image": "assets/lesions/lp_reticular.jpg"
+    "image": "assets/lesions/lp_reticular.jpg",
+    "clinicalProfile": "lp_reticular",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "lp_atrofico",
@@ -385,7 +427,9 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": "assets/lesions/lp_atrofico.jpg"
+    "image": "assets/lesions/lp_atrofico.jpg",
+    "clinicalProfile": "lp_atrofico",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "eritema_multiforme",
@@ -396,7 +440,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
     },
@@ -406,7 +450,9 @@ export const CARDS = [
       "page": 10,
       "label": "Eritema multiforme",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "eritema_multiforme",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "penfigo",
@@ -419,7 +465,7 @@ export const CARDS = [
       "multiplas": 1,
       "sistemico": 3,
       "complexo": 2,
-      "prognostico": 3
+      "prognostico": 2
     },
     "image": "assets/lesions/atlas-penfigo.jpg",
     "imageSource": {
@@ -427,16 +473,18 @@ export const CARDS = [
       "page": 11,
       "label": "Pênfigo",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "penfigo",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "lupus",
-    "name": "Lupus",
+    "name": "Systemic lupus erythematosus",
     "category": "Immune-mediated",
     "rarity": "veryrare",
-    "desc": "May present with varied oral lesions and systemic disease. Management involves systemic disease control and follow-up.",
+    "desc": "A systemic autoimmune disease that may cause oral lesions, including often painless ulcers. Management depends on overall disease activity.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 1,
       "sistemico": 3,
       "complexo": 2,
@@ -448,7 +496,9 @@ export const CARDS = [
       "page": 12,
       "label": "Lúpus",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "lupus",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "lp_erosivo",
@@ -461,9 +511,11 @@ export const CARDS = [
       "multiplas": 1,
       "sistemico": 0,
       "complexo": 1,
-      "prognostico": 2
+      "prognostico": 1
     },
-    "image": "assets/lesions/lp_erosivo.jpg"
+    "image": "assets/lesions/lp_erosivo.jpg",
+    "clinicalProfile": "lp_erosivo",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "paracoccidioidomicose",
@@ -484,7 +536,9 @@ export const CARDS = [
       "page": 13,
       "label": "Paracoccidioidomicose",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "paracoccidioidomicose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "histoplasmose",
@@ -494,7 +548,7 @@ export const CARDS = [
     "desc": "Chronic ulcers and systemic manifestations, especially in immunocompromised patients. Requires investigation and systemic therapy.",
     "stats": {
       "dor": 1,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
@@ -505,7 +559,9 @@ export const CARDS = [
       "page": 14,
       "label": "Histoplasmose",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "histoplasmose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "actinomicose",
@@ -514,13 +570,15 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "A chronic infection with abscesses or fistulas. Prolonged antibiotic treatment and sometimes surgery.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 2,
-      "prognostico": 1
+      "prognostico": 0
     },
-    "image": "assets/lesions/actinomicose.jpg"
+    "image": "assets/lesions/actinomicose.jpg",
+    "clinicalProfile": "actinomicose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "ameloblastoma",
@@ -529,13 +587,15 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "A benign but locally aggressive odontogenic tumor; extensive surgery may be required.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 2,
       "prognostico": 2
     },
-    "image": "assets/lesions/ameloblastoma.jpg"
+    "image": "assets/lesions/ameloblastoma.jpg",
+    "clinicalProfile": "ameloblastoma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "mixoma",
@@ -550,7 +610,9 @@ export const CARDS = [
       "complexo": 2,
       "prognostico": 2
     },
-    "image": "assets/lesions/mixoma.jpg"
+    "image": "assets/lesions/mixoma.jpg",
+    "clinicalProfile": "mixoma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "queratocisto",
@@ -560,12 +622,14 @@ export const CARDS = [
     "desc": "An odontogenic cyst with a potential for recurrence. Surgical management and follow-up are common.",
     "stats": {
       "dor": 0,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
     },
-    "image": "assets/lesions/queratocisto.jpg"
+    "image": "assets/lesions/queratocisto.jpg",
+    "clinicalProfile": "queratocisto",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "adenoma_pleomorfico",
@@ -580,7 +644,9 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": "assets/lesions/adenoma_pleomorfico.jpg"
+    "image": "assets/lesions/adenoma_pleomorfico.jpg",
+    "clinicalProfile": "adenoma_pleomorfico",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "warthin",
@@ -595,7 +661,9 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/warthin.jpg"
+    "image": "assets/lesions/warthin.jpg",
+    "clinicalProfile": "warthin",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "tuberculose",
@@ -605,7 +673,7 @@ export const CARDS = [
     "desc": "Chronic ulcers and systemic symptoms. Requires confirmation and prolonged systemic treatment.",
     "stats": {
       "dor": 1,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 3,
       "complexo": 2,
       "prognostico": 2
@@ -616,18 +684,20 @@ export const CARDS = [
       "page": 15,
       "label": "Tuberculose",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "tuberculose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "leishmaniose",
-    "name": "Leishmaniasis",
+    "name": "Mucosal leishmaniasis",
     "category": "Infectious (parasitic)",
     "rarity": "veryrare",
-    "desc": "May cause ulcerated lesions and systemic symptoms depending on the clinical form. Requires specific diagnosis and treatment.",
+    "desc": "A parasitic infection that can damage oral and upper airway mucosa. Specialist systemic treatment is needed; this card represents mucosal rather than visceral disease.",
     "stats": {
-      "dor": 1,
-      "multiplas": 1,
-      "sistemico": 3,
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
       "complexo": 2,
       "prognostico": 2
     },
@@ -637,7 +707,9 @@ export const CARDS = [
       "page": 16,
       "label": "Leishmaniose",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "leishmaniose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "eritroplasia",
@@ -646,11 +718,11 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "A well-defined red patch with a high risk of dysplasia or carcinoma. Usually requires biopsy and active management.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
-      "prognostico": 3
+      "prognostico": 2
     },
     "image": "assets/lesions/atlas-eritroplasia.jpg",
     "imageSource": {
@@ -658,7 +730,9 @@ export const CARDS = [
       "page": 17,
       "label": "Eritroplasia",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "eritroplasia",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "cme",
@@ -667,13 +741,15 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "A malignant salivary gland tumor; treatment is usually surgical and may include adjuvant therapies.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 2,
       "prognostico": 2
     },
-    "image": "assets/lesions/cme.jpg"
+    "image": "assets/lesions/cme.jpg",
+    "clinicalProfile": "cme",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "cce",
@@ -682,11 +758,11 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "The most common oral malignancy; may ulcerate and infiltrate. Prognosis depends on early staging.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 2,
-      "prognostico": 3
+      "prognostico": 2
     },
     "image": "assets/lesions/atlas-cce.jpg",
     "imageSource": {
@@ -694,14 +770,16 @@ export const CARDS = [
       "page": 18,
       "label": "Carcinoma de células escamosas",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "cce",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "mucormicose",
-    "name": "Mucormycosis",
+    "name": "Rhino-orbito-cerebral mucormycosis",
     "category": "Infectious (fungal)",
     "rarity": "boss",
-    "desc": "An aggressive opportunistic infection with necrosis and high systemic risk. Requires urgent, complex management.",
+    "desc": "An aggressive invasive fungal infection that may cause palatal necrosis and extend into the sinuses, orbit or brain. Urgent multidisciplinary treatment is required.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -715,7 +793,9 @@ export const CARDS = [
       "page": 19,
       "label": "Mucormicose",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "mucormicose",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "sialolitíase",
@@ -736,7 +816,9 @@ export const CARDS = [
       "page": 4,
       "label": "Sialolitíase",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "sialolitiase",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "eritema_multiforme_dup",
@@ -747,7 +829,7 @@ export const CARDS = [
     "stats": {
       "dor": 1,
       "multiplas": 1,
-      "sistemico": 3,
+      "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
     },
@@ -757,7 +839,9 @@ export const CARDS = [
       "page": 10,
       "label": "Eritema multiforme",
       "type": "ai_simulation"
-    }
+    },
+    "clinicalProfile": "eritema_multiforme",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "adenoma_pleomorfico_dup",
@@ -772,7 +856,9 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 1
     },
-    "image": "assets/lesions/adenoma_pleomorfico.jpg"
+    "image": "assets/lesions/adenoma_pleomorfico.jpg",
+    "clinicalProfile": "adenoma_pleomorfico",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "tumor_warthin_dup",
@@ -787,7 +873,9 @@ export const CARDS = [
       "complexo": 1,
       "prognostico": 0
     },
-    "image": "assets/lesions/warthin.jpg"
+    "image": "assets/lesions/warthin.jpg",
+    "clinicalProfile": "warthin",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "estomatite_nicotinica_dup",
@@ -802,7 +890,9 @@ export const CARDS = [
       "complexo": 0,
       "prognostico": 0
     },
-    "image": "assets/lesions/estomatite_nicotinica.jpg"
+    "image": "assets/lesions/estomatite_nicotinica.jpg",
+    "clinicalProfile": "estomatite_nicotinica",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_40",
@@ -826,7 +916,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_40",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_44",
@@ -838,7 +929,7 @@ export const CARDS = [
       "dor": 0,
       "multiplas": 1,
       "sistemico": 0,
-      "complexo": 1,
+      "complexo": 0,
       "prognostico": 0
     },
     "image": "assets/exams/exam-44.jpg",
@@ -850,7 +941,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_44",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_46",
@@ -862,7 +954,7 @@ export const CARDS = [
       "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
-      "complexo": 1,
+      "complexo": 0,
       "prognostico": 1
     },
     "image": "assets/exams/exam-46.jpg",
@@ -874,7 +966,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "exam_46",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_49",
@@ -884,10 +977,10 @@ export const CARDS = [
     "desc": "A reactive giant-cell lesion caused by excess parathyroid hormone. Bone resorption can produce expansile radiolucent lesions in the jaws.",
     "stats": {
       "dor": 0,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 3,
       "complexo": 2,
-      "prognostico": 1
+      "prognostico": 0
     },
     "image": "assets/exams/exam-49.jpg",
     "imageSource": {
@@ -898,7 +991,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_49",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_51",
@@ -911,7 +1005,7 @@ export const CARDS = [
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 2,
-      "prognostico": 3
+      "prognostico": 2
     },
     "image": "assets/exams/exam-51.jpg",
     "imageSource": {
@@ -922,7 +1016,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_51",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_52",
@@ -946,7 +1041,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "sialolitiase",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_53",
@@ -955,11 +1051,11 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "A malignant soft-tissue tumor showing skeletal muscle differentiation, most often affecting children and adolescents. Head and neck lesions can form a rapidly enlarging mass.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 2,
-      "prognostico": 3
+      "prognostico": 2
     },
     "image": "assets/exams/exam-53.jpg",
     "imageSource": {
@@ -970,7 +1066,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_53",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_56",
@@ -994,7 +1091,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_56",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_59",
@@ -1018,7 +1116,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_59",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_62",
@@ -1042,7 +1141,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_62",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_63",
@@ -1052,7 +1152,7 @@ export const CARDS = [
     "desc": "A developmental odontogenic cyst with a keratin-producing lining. It often involves the posterior mandible and may grow extensively with limited expansion; recurrence can occur.",
     "stats": {
       "dor": 0,
-      "multiplas": 1,
+      "multiplas": 0,
       "sistemico": 0,
       "complexo": 1,
       "prognostico": 1
@@ -1066,7 +1166,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "queratocisto",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_64",
@@ -1090,7 +1191,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "exam_64",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_65",
@@ -1099,7 +1201,7 @@ export const CARDS = [
     "rarity": "veryrare",
     "desc": "A benign but locally invasive odontogenic tumor, often involving the posterior mandible. It typically causes slow, painless expansion and may appear as a multilocular radiolucency.",
     "stats": {
-      "dor": 1,
+      "dor": 0,
       "multiplas": 0,
       "sistemico": 0,
       "complexo": 2,
@@ -1114,7 +1216,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "ameloblastoma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_67",
@@ -1123,11 +1226,11 @@ export const CARDS = [
     "rarity": "boss",
     "desc": "A rapidly growing, aggressive B-cell lymphoma that can involve the jaws, especially in its endemic form. Oral involvement may cause swelling, loose teeth and bone destruction.",
     "stats": {
-      "dor": 1,
-      "multiplas": 1,
+      "dor": 0,
+      "multiplas": 0,
       "sistemico": 3,
       "complexo": 2,
-      "prognostico": 3
+      "prognostico": 2
     },
     "image": "assets/exams/exam-67.jpg",
     "imageSource": {
@@ -1138,7 +1241,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "exam_67",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_68",
@@ -1162,7 +1266,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Computed tomography (CT)",
-    "provisionalStats": true
+    "clinicalProfile": "mixoma",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_69",
@@ -1186,7 +1291,8 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "exam_69",
+    "scoreBasis": "typical-presentation-v1"
   },
   {
     "id": "exam_70",
@@ -1210,6 +1316,7 @@ export const CARDS = [
     },
     "imageKind": "exam",
     "examType": "Panoramic radiograph",
-    "provisionalStats": true
+    "clinicalProfile": "exam_70",
+    "scoreBasis": "typical-presentation-v1"
   }
 ];

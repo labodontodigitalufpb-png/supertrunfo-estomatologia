@@ -1,6 +1,6 @@
 # Sources for brief English disease descriptions
 
-Reviewed 2026-12-22. These are general summaries, not findings established from individual supplied images. Image provenance and provisional game statistics remain in cards.js; their technical notes are omitted from the card face.
+Reviewed 2026-12-22. These are general summaries, not findings established from individual supplied images. Image provenance and educational game statistics remain in cards.js; their technical notes are omitted from the card face. The collection-wide scoring rubric and phenotype assumptions are documented in ../../SCORING.md.
 
 - Radicular cyst, dentigerous cyst, odontogenic keratocyst: https://www.ncbi.nlm.nih.gov/books/NBK574529/
 - Calcifying epithelial odontogenic tumor, ameloblastoma, odontogenic myxoma, odontoma, adenomatoid odontogenic tumor: https://www.ncbi.nlm.nih.gov/books/NBK572116/

@@ -47,8 +47,8 @@ Modo competitivo:
 - Após o reveal, ambos veem o confronto (snapshot da rodada).
 
 ## 6) Updated game balance
-- Pain scores presence only: 0 = absent, 1 = present. Intensity gives no additional points.
-- Systemic involvement scores 0 when absent or 3 when present.
+- Pain scores the typical presentation: 0 = generally painless, 1 = characteristically painful. Intensity gives no additional points.
+- Systemic involvement scores 0 or 3 according to the typical disease profile; see SCORING.md.
 - The higher chosen attribute still wins. If it ties, systemic involvement decides the round.
 - If the chosen attribute and systemic involvement both tie, each player keeps their card.
 - Systemic involvement is shown first; pain is shown last.
@@ -64,3 +64,8 @@ within a match. Newly added cards enter the pending rotation. Existing rooms
 keep their original decks. Clearing browser storage resets this sequence;
 rotation is independent across browsers and devices.
 Validation: node --test tests/*.test.mjs
+
+## Typical-presentation scores
+All 62 cards follow the same educational rubric. See SCORING.md for the
+53 shared disease profiles, final score matrix, phenotype assumptions and sources.
+Both players should reload between matches to use the updated scores.

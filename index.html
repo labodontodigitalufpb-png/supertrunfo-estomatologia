@@ -52,7 +52,8 @@
           <li>Click <b>Next round</b> to continue. The winner chooses the next attribute; after a full tie, the turn alternates.</li>
         </ol>
         <p><b>Systemic involvement:</b> 0 or 3 points. If the chosen attribute ties, higher systemic involvement wins. If both also tie on systemic involvement, each player keeps their card and moves it to the bottom of their deck.</p>
-        <p><b>Pain:</b> 0 or 1 point, based on presence only. Greater pain intensity gives no extra points.</p>
+        <p><b>Pain:</b> 0 or 1 point, based on whether pain is characteristic of the usual presentation. Greater pain intensity gives no extra points.</p>
+        <p><b>Scoring:</b> attributes describe the usual disease presentation, not findings inferred from an individual image. Clinical and imaging versions of the same disease share scores. See the Quick guide for the scoring criteria.</p>
         <p><b>Card images:</b> your opponent’s card stays hidden until Reveal. Click a visible image to enlarge it.</p>
       </details>
     </section>
@@ -102,8 +103,12 @@
           <p><b>Goal:</b> collect all the cards. Each new room starts with 30 cards, split into 15 per player. New matches draw from the remaining collection before starting another cycle.</p>
           <p><b>Turn:</b> the player whose turn it is chooses one attribute. Then click <b>Reveal</b>. The higher value wins and takes both cards.</p>
           <p><b>Systemic priority:</b> scores 0 when absent or 3 when present. If the chosen attribute ties, the card with higher systemic involvement wins. If systemic involvement also ties, each player keeps their card (both cards move to the bottom of their respective decks).</p>
-          <p><b>Pain:</b> scores presence only (0 = absent, 1 = present). Greater pain intensity gives no extra points. These are game balance values, not clinical severity scores.</p>
-          <p><b>Imaging scores:</b> provisional game values; the supplied imaging answer key contains no scores. These values need instructor review.</p>
+          <p><b>Pain:</b> scores the usual presentation (0 = generally painless, 1 = characteristically painful). Greater intensity gives no extra points.</p>
+          <p><b>Score basis:</b> all cards represent the usual presentation of the named disease, with the same scores for clinical and imaging versions. They do not describe an individual patient or establish findings from an image. These educational categories are not a validated clinical scale.</p>
+          <p><b>Systemic involvement:</b> 3 for a systemic underlying disease, hematologic malignancy or characteristic disease beyond the oral region; 0 for the localized presentation. A risk factor, systemic medication, fever or possible metastasis alone does not earn 3 points.</p>
+          <p><b>Multiple lesions:</b> 1 for a characteristically multifocal presentation; 0 for a usually solitary lesion. Recurrence, compartments in one lesion, and possible syndromic variants do not count by themselves.</p>
+          <p><b>Treatment complexity:</b> 0 = observation, prevention or removal of an irritant; 1 = routine medication or a local procedure; 2 = major surgery, prolonged specialist systemic therapy or multidisciplinary care.</p>
+          <p><b>Prognosis:</b> educational burden after appropriate care: 0 = usually resolves or has an excellent outcome; 1 = chronicity, recurrence or surveillance burden; 2 = substantial local morbidity, meaningful malignant potential or serious but potentially controllable disease; 3 = persistent major disease burden or an acutely life-threatening invasive course. This is not a survival estimate. Cancer stage, grade, subtype and treatment response can change actual outcomes.</p>
           <p><b>Learning mode:</b> before revealing, read the short clinical description.</p>
           <p><b>Images:</b> Lesion illustrations are AI-generated simulations. Imaging cards use examinations extracted from the supplied PDF, with source details retained in the project records. Original labels are preserved. Images from the supplied atlas include their source page in the caption and retain their original labels. Clinical accuracy has not been validated; these illustrations are not diagnostic references.</p>
           <ul>
@@ -120,6 +125,6 @@
 
   <footer class="site-footer">developed by Professor Paulo Bonan /UFPB</footer>
 
-  <script type="module" src="mp.js?v=20261222-disease-descriptions"></script>
+  <script type="module" src="mp.js?v=20261222-typical-scores"></script>
 </body>
 </html>

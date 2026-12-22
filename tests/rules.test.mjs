@@ -8,11 +8,11 @@ const source = await readFile(new URL('../cards.js', import.meta.url), 'utf8');
 const { CARDS } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
 const byId = new Map(CARDS.map(card => [card.id, card]));
 
-test('pain is presence only and systemic involvement is presented first', () => {
+test('pain follows typical presentation and systemic involvement is presented first', () => {
   assert.equal(CARDS.length, 62);
   assert.ok(CARDS.every(card => [0, 1].includes(card.stats.dor)));
   assert.equal(byId.get('lp_erosivo').stats.dor, 1);
-  assert.equal(byId.get('mucocele').stats.dor, 1);
+  assert.equal(byId.get('mucocele').stats.dor, 0);
   assert.equal(byId.get('lipoma').stats.dor, 0);
   assert.equal(ATTRS[0].key, 'sistemico');
   assert.equal(ATTRS.at(-1).key, 'dor');
@@ -26,9 +26,9 @@ test('systemic involvement is worth three points when present', () => {
 });
 
 test('systemic involvement wins when the chosen pain attribute ties', () => {
-  const result = compareRound(byId.get('lp_erosivo'), byId.get('lupus'), 'dor');
-  assert.equal(result.v1, 1);
-  assert.equal(result.v2, 1);
+  const result = compareRound(byId.get('mucocele'), byId.get('lupus'), 'dor');
+  assert.equal(result.v1, 0);
+  assert.equal(result.v2, 0);
   assert.equal(result.winner, -1);
   assert.equal(result.usedSystemicTieBreak, true);
 });
@@ -86,8 +86,8 @@ async function revealRoom(p1Card, p2Card, extras = true) {
 
 test('multiplayer reveal awards tied cards and the turn to either systemic winner', async () => {
   for (const p1Wins of [true, false]) {
-    const first = p1Wins ? 'lupus' : 'lp_erosivo';
-    const second = p1Wins ? 'lp_erosivo' : 'lupus';
+    const first = p1Wins ? 'lupus' : 'mucocele';
+    const second = p1Wins ? 'mucocele' : 'lupus';
     const update = await revealRoom(first, second);
     const winner = p1Wins ? 'p1' : 'p2';
     const loser = p1Wins ? 'p2' : 'p1';
@@ -114,9 +114,9 @@ test('a full tie rotates both decks and alternates the turn', async () => {
 });
 
 test('a systemic tie-break can finish the game', async () => {
-  const update = await revealRoom('lupus', 'lp_erosivo', false);
+  const update = await revealRoom('lupus', 'mucocele', false);
   assert.equal(update.status, 'finished');
-  assert.deepEqual(update['p1.deck'], ['lupus', 'lp_erosivo']);
+  assert.deepEqual(update['p1.deck'], ['lupus', 'mucocele']);
   assert.deepEqual(update['p2.deck'], []);
   assert.match(update.lastResult, /Game over/);
 });
@@ -128,9 +128,53 @@ test('imaging expansion preserves source identities and provides local assets', 
   assert.deepEqual(exams.map(card => card.imageSource.card), [40,44,46,49,51,52,53,56,59,62,63,64,65,67,68,69,70]);
   for (const card of exams) {
     assert.ok(card.imageSource.page >= 1 && card.imageSource.page <= 5);
-    assert.equal(card.provisionalStats, true);
+    assert.equal(card.scoreBasis, 'typical-presentation-v1');
     assert.match(card.examType, /Computed tomography|Panoramic radiograph/);
     for (const { key } of ATTRS) assert.ok(Number.isInteger(card.stats[key]));
     assert.ok((await readFile(new URL(`../${card.image}`, import.meta.url))).length > 1000);
   }
+});
+
+test('every card uses the same typical-presentation rubric and legal score ranges', () => {
+  for (const card of CARDS) {
+    assert.equal(card.scoreBasis, 'typical-presentation-v1');
+    assert.ok(card.clinicalProfile);
+    assert.ok([0, 1].includes(card.stats.dor));
+    assert.ok([0, 1].includes(card.stats.multiplas));
+    assert.ok([0, 3].includes(card.stats.sistemico));
+    assert.ok([0, 1, 2].includes(card.stats.complexo));
+    assert.ok([0, 1, 2, 3].includes(card.stats.prognostico));
+  }
+});
+
+test('clinical, imaging and duplicate cards share scores for the same disease', () => {
+  const profiles = new Map();
+  for (const card of CARDS) {
+    if (profiles.has(card.clinicalProfile)) {
+      assert.deepEqual(card.stats, profiles.get(card.clinicalProfile), card.id);
+    } else {
+      profiles.set(card.clinicalProfile, card.stats);
+    }
+  }
+  assert.equal(profiles.size, 53);
+  for (const [clinical, imaging] of [
+    ['sialolitiase', 'exam_52'], ['queratocisto', 'exam_63'],
+    ['ameloblastoma', 'exam_65'], ['mixoma', 'exam_68'],
+  ]) assert.deepEqual(byId.get(clinical).stats, byId.get(imaging).stats);
+});
+
+test('localized or syndromic possibilities do not automatically award systemic or multiple points', () => {
+  for (const id of ['candidose', 'sialoadenite', 'actinomicose', 'cme', 'cce', 'leishmaniose']) {
+    assert.equal(byId.get(id).stats.sistemico, 0, id);
+  }
+  for (const id of ['hemangioma', 'neurofibroma', 'leucoplasia', 'queratocisto', 'exam_63', 'exam_49', 'exam_67']) {
+    assert.equal(byId.get(id).stats.multiplas, 0, id);
+  }
+  for (const id of ['mucocele', 'estomatite_protetica', 'ameloblastoma', 'exam_65', 'exam_67', 'exam_53']) {
+    assert.equal(byId.get(id).stats.dor, 0, id);
+  }
+  assert.equal(byId.get('exam_44').stats.complexo, 0);
+  assert.equal(byId.get('exam_46').stats.complexo, 0);
+  assert.equal(byId.get('exam_67').stats.prognostico, 2);
+  assert.equal(byId.get('exam_56').stats.prognostico, 3);
 });
