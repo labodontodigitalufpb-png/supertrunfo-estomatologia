@@ -9,7 +9,7 @@ const { CARDS } = await import(`data:text/javascript;base64,${Buffer.from(source
 const byId = new Map(CARDS.map(card => [card.id, card]));
 
 test('pain is presence only and systemic involvement is presented first', () => {
-  assert.equal(CARDS.length, 45);
+  assert.equal(CARDS.length, 62);
   assert.ok(CARDS.every(card => [0, 1].includes(card.stats.dor)));
   assert.equal(byId.get('lp_erosivo').stats.dor, 1);
   assert.equal(byId.get('mucocele').stats.dor, 1);
@@ -119,4 +119,18 @@ test('a systemic tie-break can finish the game', async () => {
   assert.deepEqual(update['p1.deck'], ['lupus', 'lp_erosivo']);
   assert.deepEqual(update['p2.deck'], []);
   assert.match(update.lastResult, /Game over/);
+});
+
+test('imaging expansion preserves source identities and provides local assets', async () => {
+  const exams = CARDS.filter(card => card.imageKind === 'exam');
+  assert.equal(exams.length, 17);
+  assert.equal(new Set(CARDS.map(card => card.id)).size, CARDS.length);
+  assert.deepEqual(exams.map(card => card.imageSource.card), [40,44,46,49,51,52,53,56,59,62,63,64,65,67,68,69,70]);
+  for (const card of exams) {
+    assert.ok(card.imageSource.page >= 1 && card.imageSource.page <= 5);
+    assert.equal(card.provisionalStats, true);
+    assert.match(card.examType, /Computed tomography|Panoramic radiograph/);
+    for (const { key } of ATTRS) assert.ok(Number.isInteger(card.stats[key]));
+    assert.ok((await readFile(new URL(`../${card.image}`, import.meta.url))).length > 1000);
+  }
 });

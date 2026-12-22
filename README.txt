@@ -1,4 +1,4 @@
-# SuperTrunfo • Estomatologia (Online) — pacote final
+# Oral Cards • Oral Medicine Card Game
 
 ## 1) Arquivos
 - index.html

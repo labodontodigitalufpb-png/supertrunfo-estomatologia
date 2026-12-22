@@ -1,0 +1,2 @@
+Generated using the built-in image generation tool.
+Prompt: Use case: logo-brand. Create a polished app logo for "Oral Detective", an educational oral medicine card game. A simple recognizable emblem combining a magnifying glass and a tooth with a subtle playing-card silhouette. Clean flat vector-like design, navy and teal with a small amber accent, light background, square composition. No letters, no words, no watermark. Suitable for a small app header and favicon.

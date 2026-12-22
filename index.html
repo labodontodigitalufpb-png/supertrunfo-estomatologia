@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>SuperTrunfo • Oral Medicine (Online)</title>
-  <link rel="stylesheet" href="styles.css?v=20261219-branding" />
+  <title>Oral Cards • Oral Medicine Card Game</title>
+  <link rel="icon" type="image/png" href="assets/branding/oral-cards.png" />
+  <link rel="stylesheet" href="styles.css?v=20261222-oral-cards" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <img class="logo" src="assets/branding/labodigit.jpeg" alt="LABODIGIT — Laboratório de Odontologia Digital" width="112" height="112" />
+      <img class="logo" src="assets/branding/oral-cards.png" alt="Oral Cards — tooth and magnifying glass logo" width="112" height="112" />
       <div>
-        <div class="title">SuperTrunfo • Oral Medicine</div>
+        <div class="title">Oral Cards</div>
         <div class="subtitle">Multiplayer (rooms) • Undergraduate • Competitive mode</div>
       </div>
     </div>
@@ -20,6 +21,7 @@
   <main class="wrap">
     <section class="panel" id="lobby">
       <h2>Room</h2>
+      <p class="muted">62 cards • 17 imaging cases • Oral medicine</p>
 
       <label>Your name</label>
       <input id="playerName" placeholder="e.g., Ana" />
@@ -99,8 +101,9 @@
           <p><b>Turn:</b> the player whose turn it is chooses one attribute. Then click <b>Reveal</b>. The higher value wins and takes both cards.</p>
           <p><b>Systemic priority:</b> scores 0 when absent or 3 when present. If the chosen attribute ties, the card with higher systemic involvement wins. If systemic involvement also ties, each player keeps their card (both cards move to the bottom of their respective decks).</p>
           <p><b>Pain:</b> scores presence only (0 = absent, 1 = present). Greater pain intensity gives no extra points. These are game balance values, not clinical severity scores.</p>
+          <p><b>Imaging scores:</b> provisional game values; the supplied imaging answer key contains no scores. These values need instructor review.</p>
           <p><b>Learning mode:</b> before revealing, read the short clinical description.</p>
-          <p><b>Images:</b> AI-generated simulations, not patient photographs. Images from the supplied atlas include their source page in the caption and retain their original labels. Clinical accuracy has not been validated; these illustrations are not diagnostic references.</p>
+          <p><b>Images:</b> Lesion illustrations are AI-generated simulations. Imaging cards use examinations extracted from the supplied PDF, with the source page, card and case identified. Original labels are preserved. Images from the supplied atlas include their source page in the caption and retain their original labels. Clinical accuracy has not been validated; these illustrations are not diagnostic references.</p>
           <ul>
             <li>🌍 Systemic involvement (0 or 3) — decides ties in the chosen attribute</li>
             <li>🏥 Complex treatment (0–2)</li>
@@ -115,6 +118,6 @@
 
   <footer class="site-footer">developed by Professor Paulo Bonan /UFPB</footer>
 
-  <script type="module" src="mp.js?v=20261219-s3p1"></script>
+  <script type="module" src="mp.js?v=20261222-exams"></script>
 </body>
 </html>

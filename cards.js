@@ -803,5 +803,413 @@ export const CARDS = [
       "prognostico": 0
     },
     "image": "assets/lesions/estomatite_nicotinica.jpg"
+  },
+  {
+    "id": "exam_40",
+    "name": "Radicular (periapical) cyst",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "uncommon",
+    "desc": "Computed tomography (CT). Case 7, card 40 in the supplied imaging answer key. Diagnosis: Radicular (periapical) cyst.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 0
+    },
+    "image": "assets/exams/exam-40.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 1,
+      "card": 40,
+      "case": 7
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_44",
+    "name": "Florid cemento-osseous dysplasia",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "uncommon",
+    "desc": "Computed tomography (CT). Case 14, card 44 in the supplied imaging answer key. Diagnosis: Florid cemento-osseous dysplasia.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 1,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 0
+    },
+    "image": "assets/exams/exam-44.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 1,
+      "card": 44,
+      "case": 14
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_46",
+    "name": "Fibrous dysplasia",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "uncommon",
+    "desc": "Panoramic radiograph. Case 17, card 46 in the supplied imaging answer key. Diagnosis: Fibrous dysplasia.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 1
+    },
+    "image": "assets/exams/exam-46.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 1,
+      "card": 46,
+      "case": 17
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_49",
+    "name": "Brown tumor",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "uncommon",
+    "desc": "Computed tomography (CT). Case 22, card 49 in the supplied imaging answer key. Diagnosis: Brown tumor.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 1,
+      "sistemico": 3,
+      "complexo": 2,
+      "prognostico": 1
+    },
+    "image": "assets/exams/exam-49.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 1,
+      "card": 49,
+      "case": 22
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_51",
+    "name": "Osteosarcoma",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "boss",
+    "desc": "Computed tomography (CT). Case 27, card 51 in the supplied imaging answer key. Diagnosis: Osteosarcoma.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 2,
+      "prognostico": 3
+    },
+    "image": "assets/exams/exam-51.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 2,
+      "card": 51,
+      "case": 27
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_52",
+    "name": "Sialolithiasis",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "uncommon",
+    "desc": "Panoramic radiograph. Case 29, card 52 in the supplied imaging answer key. Diagnosis: Sialolithiasis.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 0
+    },
+    "image": "assets/exams/exam-52.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 2,
+      "card": 52,
+      "case": 29
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_53",
+    "name": "Rhabdomyosarcoma",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "boss",
+    "desc": "Computed tomography (CT). Case 32, card 53 in the supplied imaging answer key. Diagnosis: Rhabdomyosarcoma.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 2,
+      "prognostico": 3
+    },
+    "image": "assets/exams/exam-53.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 2,
+      "card": 53,
+      "case": 32
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_56",
+    "name": "Multiple myeloma",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "boss",
+    "desc": "Computed tomography (CT). Case 35, card 56 in the supplied imaging answer key. Diagnosis: Multiple myeloma.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 1,
+      "sistemico": 3,
+      "complexo": 2,
+      "prognostico": 3
+    },
+    "image": "assets/exams/exam-56.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 3,
+      "card": 56,
+      "case": 35
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_59",
+    "name": "Calcifying epithelial odontogenic tumor (Pindborg tumor)",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "uncommon",
+    "desc": "Computed tomography (CT). Case 38, card 59 in the supplied imaging answer key. Diagnosis: Calcifying epithelial odontogenic tumor (Pindborg tumor).",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 2,
+      "prognostico": 1
+    },
+    "image": "assets/exams/exam-59.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 3,
+      "card": 59,
+      "case": 38
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_62",
+    "name": "Osteoblastoma",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "uncommon",
+    "desc": "Computed tomography (CT). Case 42, card 62 in the supplied imaging answer key. Diagnosis: Osteoblastoma.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 1
+    },
+    "image": "assets/exams/exam-62.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 3,
+      "card": 62,
+      "case": 42
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_63",
+    "name": "Odontogenic keratocyst",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "veryrare",
+    "desc": "Panoramic radiograph. Case 43, card 63 in the supplied imaging answer key. Diagnosis: Odontogenic keratocyst.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 1,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 1
+    },
+    "image": "assets/exams/exam-63.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 3,
+      "card": 63,
+      "case": 43
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_64",
+    "name": "Dentigerous cyst",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "uncommon",
+    "desc": "Panoramic radiograph. Case 44, card 64 in the supplied imaging answer key. Diagnosis: Dentigerous cyst.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 0
+    },
+    "image": "assets/exams/exam-64.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 4,
+      "card": 64,
+      "case": 44
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_65",
+    "name": "Ameloblastoma",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "veryrare",
+    "desc": "Panoramic radiograph. Case 46, card 65 in the supplied imaging answer key. Diagnosis: Ameloblastoma.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 2,
+      "prognostico": 2
+    },
+    "image": "assets/exams/exam-65.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 4,
+      "card": 65,
+      "case": 46
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_67",
+    "name": "Burkitt lymphoma",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "boss",
+    "desc": "Computed tomography (CT). Case 50, card 67 in the supplied imaging answer key. Diagnosis: Burkitt lymphoma.",
+    "stats": {
+      "dor": 1,
+      "multiplas": 1,
+      "sistemico": 3,
+      "complexo": 2,
+      "prognostico": 3
+    },
+    "image": "assets/exams/exam-67.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 4,
+      "card": 67,
+      "case": 50
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_68",
+    "name": "Odontogenic myxoma",
+    "category": "Imaging • Computed tomography (CT)",
+    "rarity": "veryrare",
+    "desc": "Computed tomography (CT). Case 51, card 68 in the supplied imaging answer key. Diagnosis: Odontogenic myxoma.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 2,
+      "prognostico": 2
+    },
+    "image": "assets/exams/exam-68.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 5,
+      "card": 68,
+      "case": 51
+    },
+    "imageKind": "exam",
+    "examType": "Computed tomography (CT)",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_69",
+    "name": "Odontoma",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "uncommon",
+    "desc": "Panoramic radiograph. Case 52, card 69 in the supplied imaging answer key. Diagnosis: Odontoma.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 0
+    },
+    "image": "assets/exams/exam-69.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 5,
+      "card": 69,
+      "case": 52
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
+  },
+  {
+    "id": "exam_70",
+    "name": "Adenomatoid odontogenic tumor",
+    "category": "Imaging • Panoramic radiograph",
+    "rarity": "uncommon",
+    "desc": "Panoramic radiograph. Case 53, card 70 in the supplied imaging answer key. Diagnosis: Adenomatoid odontogenic tumor.",
+    "stats": {
+      "dor": 0,
+      "multiplas": 0,
+      "sistemico": 0,
+      "complexo": 1,
+      "prognostico": 0
+    },
+    "image": "assets/exams/exam-70.jpg",
+    "imageSource": {
+      "document": "Oral_Detective_Exames.pdf",
+      "page": 5,
+      "card": 70,
+      "case": 53
+    },
+    "imageKind": "exam",
+    "examType": "Panoramic radiograph",
+    "provisionalStats": true
   }
 ];
