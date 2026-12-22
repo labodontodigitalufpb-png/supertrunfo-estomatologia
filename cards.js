@@ -809,7 +809,7 @@ export const CARDS = [
     "name": "Radicular (periapical) cyst",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "uncommon",
-    "desc": "Computed tomography (CT). Case 7, card 40 in the supplied imaging answer key. Diagnosis: Radicular (periapical) cyst.",
+    "desc": "An inflammatory cyst at the root tip of a tooth with a nonvital pulp. It usually appears as a well-defined radiolucency around the apex.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -833,7 +833,7 @@ export const CARDS = [
     "name": "Florid cemento-osseous dysplasia",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "uncommon",
-    "desc": "Computed tomography (CT). Case 14, card 44 in the supplied imaging answer key. Diagnosis: Florid cemento-osseous dysplasia.",
+    "desc": "A benign fibro-osseous condition affecting several tooth-bearing areas of the jaws. Lesions become more radiopaque as they mature and are often found incidentally.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -857,7 +857,7 @@ export const CARDS = [
     "name": "Fibrous dysplasia",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "uncommon",
-    "desc": "Panoramic radiograph. Case 17, card 46 in the supplied imaging answer key. Diagnosis: Fibrous dysplasia.",
+    "desc": "A benign bone disorder in which normal bone is replaced by fibrous tissue and immature bone. It may cause painless jaw expansion with a ground-glass appearance.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -881,7 +881,7 @@ export const CARDS = [
     "name": "Brown tumor",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "uncommon",
-    "desc": "Computed tomography (CT). Case 22, card 49 in the supplied imaging answer key. Diagnosis: Brown tumor.",
+    "desc": "A reactive giant-cell lesion caused by excess parathyroid hormone. Bone resorption can produce expansile radiolucent lesions in the jaws.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -905,7 +905,7 @@ export const CARDS = [
     "name": "Osteosarcoma",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "boss",
-    "desc": "Computed tomography (CT). Case 27, card 51 in the supplied imaging answer key. Diagnosis: Osteosarcoma.",
+    "desc": "A malignant bone tumor that produces osteoid. In the jaws, it may cause swelling, pain and bone destruction, sometimes with an irregular mixed radiographic appearance.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -929,7 +929,7 @@ export const CARDS = [
     "name": "Sialolithiasis",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "uncommon",
-    "desc": "Panoramic radiograph. Case 29, card 52 in the supplied imaging answer key. Diagnosis: Sialolithiasis.",
+    "desc": "Calcified deposits within a salivary gland or duct can obstruct saliva flow. Typical symptoms include gland swelling and pain that worsen around mealtimes.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -953,7 +953,7 @@ export const CARDS = [
     "name": "Rhabdomyosarcoma",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "boss",
-    "desc": "Computed tomography (CT). Case 32, card 53 in the supplied imaging answer key. Diagnosis: Rhabdomyosarcoma.",
+    "desc": "A malignant soft-tissue tumor showing skeletal muscle differentiation, most often affecting children and adolescents. Head and neck lesions can form a rapidly enlarging mass.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -977,7 +977,7 @@ export const CARDS = [
     "name": "Multiple myeloma",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "boss",
-    "desc": "Computed tomography (CT). Case 35, card 56 in the supplied imaging answer key. Diagnosis: Multiple myeloma.",
+    "desc": "A malignancy of plasma cells that accumulates in bone marrow. It can cause multiple destructive bone lesions, including in the jaws, as well as anemia and kidney problems.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -1001,7 +1001,7 @@ export const CARDS = [
     "name": "Calcifying epithelial odontogenic tumor (Pindborg tumor)",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "uncommon",
-    "desc": "Computed tomography (CT). Case 38, card 59 in the supplied imaging answer key. Diagnosis: Calcifying epithelial odontogenic tumor (Pindborg tumor).",
+    "desc": "A rare, benign but locally invasive odontogenic tumor. It may cause slow jaw expansion and a radiolucent lesion containing scattered calcifications.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -1025,7 +1025,7 @@ export const CARDS = [
     "name": "Osteoblastoma",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "uncommon",
-    "desc": "Computed tomography (CT). Case 42, card 62 in the supplied imaging answer key. Diagnosis: Osteoblastoma.",
+    "desc": "A benign bone-forming tumor that can affect the jaws. It may cause swelling and dull pain, with a variable radiolucent or mixed appearance.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -1049,7 +1049,7 @@ export const CARDS = [
     "name": "Odontogenic keratocyst",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "veryrare",
-    "desc": "Panoramic radiograph. Case 43, card 63 in the supplied imaging answer key. Diagnosis: Odontogenic keratocyst.",
+    "desc": "A developmental odontogenic cyst with a keratin-producing lining. It often involves the posterior mandible and may grow extensively with limited expansion; recurrence can occur.",
     "stats": {
       "dor": 0,
       "multiplas": 1,
@@ -1073,7 +1073,7 @@ export const CARDS = [
     "name": "Dentigerous cyst",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "uncommon",
-    "desc": "Panoramic radiograph. Case 44, card 64 in the supplied imaging answer key. Diagnosis: Dentigerous cyst.",
+    "desc": "A developmental cyst surrounding the crown of an unerupted tooth. It usually appears as a well-defined radiolucency and may enlarge or displace nearby teeth.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -1097,7 +1097,7 @@ export const CARDS = [
     "name": "Ameloblastoma",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "veryrare",
-    "desc": "Panoramic radiograph. Case 46, card 65 in the supplied imaging answer key. Diagnosis: Ameloblastoma.",
+    "desc": "A benign but locally invasive odontogenic tumor, often involving the posterior mandible. It typically causes slow, painless expansion and may appear as a multilocular radiolucency.",
     "stats": {
       "dor": 1,
       "multiplas": 0,
@@ -1121,7 +1121,7 @@ export const CARDS = [
     "name": "Burkitt lymphoma",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "boss",
-    "desc": "Computed tomography (CT). Case 50, card 67 in the supplied imaging answer key. Diagnosis: Burkitt lymphoma.",
+    "desc": "A rapidly growing, aggressive B-cell lymphoma that can involve the jaws, especially in its endemic form. Oral involvement may cause swelling, loose teeth and bone destruction.",
     "stats": {
       "dor": 1,
       "multiplas": 1,
@@ -1145,7 +1145,7 @@ export const CARDS = [
     "name": "Odontogenic myxoma",
     "category": "Imaging • Computed tomography (CT)",
     "rarity": "veryrare",
-    "desc": "Computed tomography (CT). Case 51, card 68 in the supplied imaging answer key. Diagnosis: Odontogenic myxoma.",
+    "desc": "A benign but locally invasive odontogenic tumor with a gelatinous connective-tissue matrix. It can cause painless jaw expansion and a multilocular radiolucency.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -1169,7 +1169,7 @@ export const CARDS = [
     "name": "Odontoma",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "uncommon",
-    "desc": "Panoramic radiograph. Case 52, card 69 in the supplied imaging answer key. Diagnosis: Odontoma.",
+    "desc": "A benign developmental lesion made of dental tissues. It may appear as small tooth-like structures or a disorganized calcified mass and can delay tooth eruption.",
     "stats": {
       "dor": 0,
       "multiplas": 0,
@@ -1193,7 +1193,7 @@ export const CARDS = [
     "name": "Adenomatoid odontogenic tumor",
     "category": "Imaging • Panoramic radiograph",
     "rarity": "uncommon",
-    "desc": "Panoramic radiograph. Case 53, card 70 in the supplied imaging answer key. Diagnosis: Adenomatoid odontogenic tumor.",
+    "desc": "A benign odontogenic tumor often associated with an unerupted tooth in the anterior maxilla. It usually grows slowly and may contain small calcifications.",
     "stats": {
       "dor": 0,
       "multiplas": 0,

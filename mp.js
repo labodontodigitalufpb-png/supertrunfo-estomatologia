@@ -4,9 +4,9 @@ import {
   getFirestore, doc, setDoc, getDoc, updateDoc, onSnapshot, runTransaction, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
 
-import { CARDS } from "./cards.js?v=20261222-match30";
-import { dealMatch } from "./dealing.mjs?v=20261222-match30";
-import { ATTRS, compareRound } from "./rules.mjs?v=20261222-match30";
+import { CARDS } from "./cards.js?v=20261222-disease-descriptions";
+import { dealMatch } from "./dealing.mjs?v=20261222-disease-descriptions";
+import { ATTRS, compareRound } from "./rules.mjs?v=20261222-disease-descriptions";
 
 /**
  * ✅ COLE AQUI o firebaseConfig do seu app Web (Firebase Console → Project settings → Web app)
@@ -78,7 +78,7 @@ function createCardHTML(card, hidden=false){
   const rb = rarityBadge(card.rarity);
   const imageLabel = card.imageKind === "exam" ? card.examType : "AI-generated clinical illustration";
   const imageCaption = card.imageKind === "exam"
-    ? `${imageLabel} • Supplied imaging PDF, p. ${card.imageSource.page} • Card ${card.imageSource.card} / Case ${card.imageSource.case}`
+    ? ""
     : `AI-generated clinical illustration${card.imageSource ? (card.imageSource.page ? ` • Supplied atlas, p. ${card.imageSource.page}` : " • User-supplied image") : ""}`;
   return `
     <div class="card-head">
@@ -92,10 +92,9 @@ function createCardHTML(card, hidden=false){
       <a href="${card.image}" target="_blank" rel="noopener" aria-label="View ${imageLabel}: ${card.name}">
         <img class="lesion-image" src="${card.image}" alt="${imageLabel}: ${card.name}" width="960" height="720" loading="lazy" decoding="async" />
       </a>
-      <figcaption>${imageCaption}</figcaption>
+      ${imageCaption ? `<figcaption>${imageCaption}</figcaption>` : ""}
     </figure>` : `<p class="image-unavailable">Clinical illustration unavailable.</p>`}
     <div class="card-desc">${card.desc}</div>
-    ${card.provisionalStats ? `<p class="muted">Provisional game scores; not supplied by the imaging answer key.</p>` : ""}
     <div class="stats">
       ${ATTRS.map(a=>`
         <div class="stat" data-attr="${a.key}">
