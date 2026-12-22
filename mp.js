@@ -4,8 +4,8 @@ import {
   getFirestore, doc, setDoc, getDoc, updateDoc, onSnapshot, runTransaction, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
 
-import { CARDS } from "./cards.js?v=20261222-exams";
-import { ATTRS, compareRound } from "./rules.mjs?v=20261222-exams";
+import { CARDS } from "./cards.js?v=20261222-deck-count";
+import { ATTRS, compareRound } from "./rules.mjs?v=20261222-deck-count";
 
 /**
  * ✅ COLE AQUI o firebaseConfig do seu app Web (Firebase Console → Project settings → Web app)
@@ -137,6 +137,7 @@ function render(room){
   $("chosenAttr").textContent = room.chosenAttr ? ATTRS.find(a=>a.key===room.chosenAttr).label : "—";
   $("resultText").textContent = room.lastResult || "—";
 
+  $("totalCards").textContent = String((room.p1?.deck?.length || 0) + (room.p2?.deck?.length || 0));
   $("p1Count").textContent = String(room.p1?.deck?.length || 0);
   $("p2Count").textContent = String(room.p2?.deck?.length || 0);
   $("p1Wins").textContent = String(room.p1?.wins || 0);
