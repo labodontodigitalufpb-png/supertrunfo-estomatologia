@@ -4,9 +4,9 @@ import {
   getFirestore, doc, setDoc, getDoc, updateDoc, onSnapshot, runTransaction, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
 
-import { CARDS } from "./cards.js?v=20261222-match20";
-import { dealMatch } from "./dealing.mjs?v=20261222-match20";
-import { ATTRS, compareRound } from "./rules.mjs?v=20261222-match20";
+import { CARDS } from "./cards.js?v=20261222-match30";
+import { dealMatch } from "./dealing.mjs?v=20261222-match30";
+import { ATTRS, compareRound } from "./rules.mjs?v=20261222-match30";
 
 /**
  * ✅ COLE AQUI o firebaseConfig do seu app Web (Firebase Console → Project settings → Web app)

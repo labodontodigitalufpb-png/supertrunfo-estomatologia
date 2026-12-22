@@ -1,9 +1,9 @@
-export const MATCH_CARD_COUNT = 20;
+export const MATCH_CARD_COUNT = 30;
 
 // Keep the pending catalog order between matches; shuffle only a new cycle.
 export function dealMatch(cardIds, previous = {}, random = Math.random) {
   const catalog = [...new Set(cardIds)];
-  if (catalog.length < MATCH_CARD_COUNT) throw new Error('At least 20 cards are required.');
+  if (catalog.length < MATCH_CARD_COUNT) throw new Error('At least 30 cards are required.');
   const shuffle = values => {
     const result = values.slice();
     for (let i = result.length - 1; i > 0; i--) {
