@@ -4,8 +4,9 @@ import {
   getFirestore, doc, setDoc, getDoc, updateDoc, onSnapshot, runTransaction, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
 
-import { CARDS } from "./cards.js?v=20261222-deck-count";
-import { ATTRS, compareRound } from "./rules.mjs?v=20261222-deck-count";
+import { CARDS } from "./cards.js?v=20261222-match20";
+import { dealMatch } from "./dealing.mjs?v=20261222-match20";
+import { ATTRS, compareRound } from "./rules.mjs?v=20261222-match20";
 
 /**
  * ✅ COLE AQUI o firebaseConfig do seu app Web (Firebase Console → Project settings → Web app)
@@ -27,16 +28,11 @@ const db = getFirestore(app);
 
 const $ = (id)=>document.getElementById(id);
 
-const cardById = new Map(CARDS.map(c=>[c.id,c]));
+const ROTATION_KEY = "oral-cards-deck-rotation-v1";
+let rotationState = {};
+try { rotationState = JSON.parse(localStorage.getItem(ROTATION_KEY)) || {}; } catch {}
 
-function shuffle(arr){
-  const a = arr.slice();
-  for(let i=a.length-1;i>0;i--){
-    const j = Math.floor(Math.random()*(i+1));
-    [a[i],a[j]]=[a[j],a[i]];
-  }
-  return a;
-}
+const cardById = new Map(CARDS.map(c=>[c.id,c]));
 
 function makeRoomCode(){
   // evita letras/números parecidos
@@ -192,7 +188,8 @@ async function createRoom(){
   const name = $("playerName").value.trim() || "Player 1";
   const roomId = makeRoomCode();
 
-  const deck = shuffle(CARDS.map(c=>c.id));
+  const deal = dealMatch(CARDS.map(c=>c.id), rotationState);
+  const deck = deal.deck;
   const mid = Math.floor(deck.length/2);
 
   const roomRef = doc(db, "rooms", roomId);
@@ -209,6 +206,8 @@ async function createRoom(){
     p2: { uid: null, name: "Player 2", deck: deck.slice(mid), wins: 0 },
   });
 
+  rotationState = deal.state;
+  try { localStorage.setItem(ROTATION_KEY, JSON.stringify(rotationState)); } catch {}
   openRoom(roomId);
 }
 

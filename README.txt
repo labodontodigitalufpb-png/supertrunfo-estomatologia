@@ -55,3 +55,12 @@ Modo competitivo:
 - These are game balance values, not clinical severity scores.
 
 Validation: node --test tests/rules.test.mjs
+
+## Match size and collection rotation
+Each new room uses 20 cards (10 per player) from the 62-card collection.
+The room creator's browser saves the pending shuffled collection. Subsequent
+rooms use remaining cards before a new cycle starts, with no duplicate card IDs
+within a match. Newly added cards enter the pending rotation. Existing rooms
+keep their original decks. Clearing browser storage resets this sequence;
+rotation is independent across browsers and devices.
+Validation: node --test tests/*.test.mjs
